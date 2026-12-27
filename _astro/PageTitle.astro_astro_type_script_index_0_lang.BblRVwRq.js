@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/film.TXuFBlvj.js","_astro/preload-helper.DbjURQ8d.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DbjURQ8d.js";document.querySelector(`sw-film`)&&e(()=>import(`./film.TXuFBlvj.js`),__vite__mapDeps([0,1]));
