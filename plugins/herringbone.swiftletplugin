@@ -1,0 +1,18 @@
+// Herringbone: zigzag lines side by side. Light falls on the two directions differently, which shows as stripes.
+swiftlet.plugin({
+  id: "herringbone",
+  name: { en: "Herringbone", de: "Fischgrät" },
+  version: "1.0",
+  author: "Swiftlet",
+  surface: {
+    lines({ minX, minY, maxX, maxY, pitch }) {
+      const stripe = 8, step = pitch * Math.SQRT2, lines = []; // lines at 45°: this far apart along y they lie pitch apart
+      for (let k = Math.floor((minY - stripe) / step); k * step <= maxY; k++) {
+        const line = [];
+        for (let i = Math.floor(minX / stripe); (i - 1) * stripe <= maxX; i++) line.push([i * stripe, k * step + (i % 2 == 0 ? 0 : stripe)]);
+        lines.push(line);
+      }
+      return lines;
+    },
+  },
+});

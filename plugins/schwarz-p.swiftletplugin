@@ -1,0 +1,28 @@
+// Schwarz P (primitive): round tunnels along x, y and z that meet in every cell.
+// cos x + cos y + cos z = 0, cut at the height of the layer: rounded squares that grow until they touch.
+swiftlet.plugin({
+  id: "schwarz-p",
+  name: "Schwarz P",
+  version: "1.0",
+  author: "Swiftlet",
+  infill: {
+    lines({ minX, minY, maxX, maxY, pitch, z }) {
+      const period = 1.88 * pitch; // over all heights the lines are area / pitch long, a single layer has up to 40 % more or 20 % less
+      const w = 2 * Math.PI / period, c = Math.cos(w * z), r = 2 - Math.abs(c), n = 32;
+      // One ring around its middle: cos x + cos y = |c|
+      const ring = [];
+      for (let i = 0; i <= n; i++) {
+        const t = i % n / n * 2 * Math.PI, sin = Math.sin(t), cos = Math.cos(t);
+        ring.push([Math.sign(sin) * Math.acos(1 - r * sin * sin) / w, Math.sign(cos) * Math.acos(1 - r * cos * cos) / w]);
+      }
+      // The rings sit on the corners of the cells in one half of the period, in their middles in the other.
+      const at = c > 0 ? period / 2 : 0, lines = [];
+      for (let i = Math.floor(minX / period) - 1; i * period <= maxX + period; i++) {
+        for (let j = Math.floor(minY / period) - 1; j * period <= maxY + period; j++) {
+          lines.push(ring.map(([x, y]) => [i * period + at + x, j * period + at + y]));
+        }
+      }
+      return lines;
+    },
+  },
+});

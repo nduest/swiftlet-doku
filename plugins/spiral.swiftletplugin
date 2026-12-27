@@ -1,0 +1,18 @@
+// Spiral: one line from the middle of every surface outwards.
+swiftlet.plugin({
+  id: "spiral",
+  name: { en: "Spiral", de: "Spirale" },
+  version: "1.0",
+  author: "Swiftlet",
+  surface: {
+    lines({ minX, minY, maxX, maxY, pitch }) {
+      const x = (minX + maxX) / 2, y = (minY + maxY) / 2, end = Math.hypot(maxX - minX, maxY - minY) / 2 + pitch;
+      const line = [];
+      for (let a = 0, r = 0; r <= end; r = a * pitch / (2 * Math.PI)) {
+        line.push([x + r * Math.cos(a), y + r * Math.sin(a)]);
+        a += Math.min(0.5, Math.sqrt(0.08 / Math.max(r, pitch))); // no point more than 0.01 mm off the curve
+      }
+      return [line];
+    },
+  },
+});
