@@ -1,9 +1,0 @@
-// Tri-Hexagon: three directions in every layer. Their lines never meet all three in one point, which leaves triangles and hexagons.
-swiftlet.plugin({
-  id: "tri-hexagon",
-  name: "Tri-Hexagon",
-  description: { en: "Strong in the plane, the lines cross.", de: "Fest in der Ebene, die Linien kreuzen sich." },
-  version: "1.0",
-  author: "Swiftlet",
-  infill: { hatch: [[0, 60, 120]] },
-});
