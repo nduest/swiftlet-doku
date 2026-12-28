@@ -2,6 +2,7 @@
 swiftlet.plugin({
   id: "spiral",
   name: { en: "Spiral", de: "Spirale" },
+  description: { en: "One line from the middle outwards.", de: "Eine Linie von der Mitte nach außen." },
   version: "1.0",
   author: "Swiftlet",
   surface: {

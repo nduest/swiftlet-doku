@@ -3,12 +3,14 @@
 swiftlet.plugin({
   id: "schwarz-p",
   name: "Schwarz P",
+  description: { en: "Round tunnels, many travels.", de: "Runde Tunnel, viele Fahrten." },
   version: "1.0",
   author: "Swiftlet",
   infill: {
     lines({ minX, minY, maxX, maxY, pitch, z }) {
       const period = 1.88 * pitch; // over all heights the lines are area / pitch long, a single layer has up to 40 % more or 20 % less
-      const w = 2 * Math.PI / period, c = Math.cos(w * z), r = 2 - Math.abs(c), n = 32;
+      const w = 2 * Math.PI / period, c = Math.cos(w * z), r = 2 - Math.abs(c);
+      const n = 4 * Math.min(8, Math.ceil(2.5 * Math.sqrt(period))); // points per ring, small ones need fewer
       // One ring around its middle: cos x + cos y = |c|
       const ring = [];
       for (let i = 0; i <= n; i++) {

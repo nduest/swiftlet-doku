@@ -2,6 +2,7 @@
 swiftlet.plugin({
   id: "herringbone",
   name: { en: "Herringbone", de: "Fischgrät" },
+  description: { en: "Zigzag that reflects the light in two ways.", de: "Zickzack, der das Licht zweifach spiegelt." },
   version: "1.0",
   author: "Swiftlet",
   surface: {

@@ -3,6 +3,7 @@
 swiftlet.plugin({
   id: "schwarz-d",
   name: "Schwarz D",
+  description: { en: "Like Gyroid, about as strong in every direction.", de: "Wie Gyroid, in alle Richtungen ähnlich fest." },
   version: "1.0",
   author: "Swiftlet",
   infill: {
@@ -12,8 +13,13 @@ swiftlet.plugin({
       // Diagonals u = x + y and v = x − y. Whichever is solved for, the curve runs along the other without a stop.
       const u = [w * (minX + minY), w * (maxX + maxY)], v = [w * (minX - maxY), w * (maxX - minY)];
       const alongV = Math.abs(c) >= Math.abs(s), [from, to] = alongV ? v : u, [lo, hi] = alongV ? u : v;
-      const step = turn / 24, first = Math.floor(from / step), last = Math.ceil(to / step), lines = [];
+      const step = turn / Math.min(24, Math.ceil(8 * Math.sqrt(period))), lines = []; // small cells need fewer points
       for (let k = Math.floor(lo / turn) - 1; k <= Math.ceil(hi / turn) + 1; k++) {
+        // Only the part of the curve that lies over the area: it stays within a turn of the diagonal at k.
+        const m = k * turn, [a0, a1] = alongV ? [Math.max(2 * w * minX - m, m - 2 * w * maxY), Math.min(2 * w * maxX - m, m - 2 * w * minY)]
+          : [Math.max(2 * w * minX - m, 2 * w * minY + m), Math.min(2 * w * maxX - m, 2 * w * maxY + m)];
+        const first = Math.floor((Math.max(from, a0 - turn)) / step), last = Math.ceil((Math.min(to, a1 + turn)) / step);
+        if (first >= last) continue;
         for (const side of [0, 1]) {
           const line = [];
           for (let i = first; i <= last; i++) {

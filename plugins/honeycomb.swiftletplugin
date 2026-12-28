@@ -3,6 +3,7 @@
 swiftlet.plugin({
   id: "honeycomb",
   name: "Honeycomb",
+  description: { en: "Upright walls, no line crosses another.", de: "Senkrechte Waben, keine Linie kreuzt eine andere." },
   version: "1.0",
   author: "Swiftlet",
   infill: {
