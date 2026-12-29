@@ -84,10 +84,22 @@ Not-Aus, zeigt der Drucker in der Symbolleiste den Grund.
 Zeichen wie Klammern, <code dir="auto">+</code> oder <code dir="auto">#</code> ersetzt der Dateiname durch <code dir="auto">_</code>. Schließt du das Fenster während des Hochladens, fragt Swiftlet nach.</p>
 <p>Ist der Drucker nicht erreichbar, bietet Swiftlet <strong>G-Code exportieren …</strong> an, ohne Moonraker-URL zusätzlich
 <strong>Drucker einrichten …</strong>.</p>
+<p>Ist der Drucker an seiner <a href="/swiftlet-doku/anleitung/drucker/#steckdose-%C3%BCber-home-assistant">Steckdose</a> ausgeschaltet, heißt die Standardtaste
+<strong>Einschalten und hochladen</strong>. Swiftlet wartet, bis Klipper bereit ist, und lädt dann hoch. Den Druck startest du danach selbst.</p>
 <p>Den Namen der Datei bildet eine Vorlage, standardmäßig der Modellname. Siehe
 <a href="/swiftlet-doku/anleitung/app-einstellungen/#g-code">Swiftlet-Einstellungen</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="g-code-als-datei-sichern">G-Code als Datei sichern</h2><a class="sl-anchor-link" href="#g-code-als-datei-sichern"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „G-Code als Datei sichern“</span></a></div>
 <p>Wähle <strong>Ablage > G-Code exportieren …</strong> (⇧⌘E). Das geht auch ohne Drucker, etwa für eine SD-Karte.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="ein--und-ausschalten">Ein- und Ausschalten</h2><a class="sl-anchor-link" href="#ein--und-ausschalten"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Ein- und Ausschalten“</span></a></div>
+<p>Mit einer <a href="/swiftlet-doku/anleitung/drucker/#steckdose-%C3%BCber-home-assistant">Steckdose in Home Assistant</a> schaltest du den Drucker im Druckerfenster,
+im Menü <strong>Drucker</strong> oder über das Symbol in der Menüleiste.</p>
+<ul>
+<li><strong>Einschalten</strong>: Swiftlet verbindet sich, sobald der Drucker hochgefahren ist.</li>
+<li><strong>Ausschalten …</strong>: Swiftlet schaltet die Heizungen ab und wartet, bis die Düse unter 50 °C ist, damit der Hotend-Lüfter so lange läuft.
+Dann fährt es den Rechner des Druckers herunter und schaltet zuletzt den Strom ab. <strong>Anlassen</strong> bricht das ab, solange die Düse abkühlt.</li>
+</ul>
+<p>Während eines Drucks oder einer Pause lässt sich der Drucker nicht ausschalten. Lass Swiftlet beim Ausschalten geöffnet, bis der Drucker aus ist.</p>
+<aside aria-label="Wichtig" class="starlight-aside starlight-aside--caution"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"></path></svg>Wichtig</p><div class="starlight-aside__content"><p>Antwortet Moonraker nicht, schaltet <strong>Ausschalten …</strong> nach einer Rückfrage sofort den Strom ab. Ein laufender Druck bricht dabei ab.</p></div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="druck-überwachen">Druck überwachen</h2><a class="sl-anchor-link" href="#druck-überwachen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Druck überwachen“</span></a></div>
 <p>Klicke in der Symbolleiste auf den Druckernamen oder wähle <strong>Drucker > Druckerstatus</strong>. Das Fenster zeigt:</p>
 <ul>
@@ -97,7 +109,7 @@ Zeichen wie Klammern, <code dir="auto">+</code> oder <code dir="auto">#</code> e
 <li>Dateiname, Fortschritt, Schicht und die voraussichtliche Fertigzeit</li>
 <li><strong>Pausieren</strong> bzw. <strong>Fortsetzen</strong> und <strong>Abbrechen …</strong></li>
 <li>ohne laufenden Druck den neuesten Druck, dessen Datei noch auf dem Drucker liegt, mit <strong>Erneut drucken …</strong>
-Swiftlet fragt vorher, ob das Druckbett frei ist; die Eingabetaste bricht ab.</li>
+Swiftlet fragt vorher, ob das Druckbett frei ist; die Eingabetaste bricht ab. Mit <a href="/swiftlet-doku/anleitung/drucker/#stromkosten">Stromzähler</a> steht dort auch der Verbrauch.</li>
 <li>den Kompass, der die Weboberfläche des Druckers öffnet, etwa Mainsail oder Fluidd</li>
 </ul>
 <p>Die Restzeit beruht auf der <a href="/swiftlet-doku/anleitung/vorschau/#ergebnis">korrigierten Schätzung</a> für diesen Drucker und, zum Ende hin zunehmend, auf
