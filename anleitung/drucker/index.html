@@ -87,40 +87,19 @@ Druckereinstellungen neu ein.</p>
 <li><strong>Ausschalten</strong>: braucht unter <strong>Einstellungen > Server</strong> den Befehl zum Herunterfahren. OctoPi bringt ihn mit.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="marlin">Marlin</h2><a class="sl-anchor-link" href="#marlin"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Marlin“</span></a></div>
-<p>Die Grenzen des Druckers zeigt <code dir="auto">M503</code> im Terminal von OctoPrint. Trage sie unter <strong>Bewegung</strong> und <strong>Grenzen</strong> ein, sonst stimmt die
-Druckzeit nicht:</p>
-<table>
-<thead>
-<tr>
-<th>Einstellung</th>
-<th>Marlin</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Max. Beschleunigung</strong></td>
-<td>der kleinere Wert aus <code dir="auto">M201</code> X/Y und <code dir="auto">M204</code> P</td>
-</tr>
-<tr>
-<td><strong>Jerk X/Y</strong></td>
-<td><code dir="auto">M205</code> X/Y</td>
-</tr>
-<tr>
-<td><strong>Junction Deviation</strong></td>
-<td><code dir="auto">M205</code> J, falls dort J statt X und Y steht</td>
-</tr>
-<tr>
-<td><strong>Max. Geschwindigkeit</strong>, <strong>Max. Z-Geschwindigkeit</strong></td>
-<td><code dir="auto">M203</code> X/Y und Z</td>
-</tr>
-<tr>
-<td><strong>Max. Retraction-Geschwindigkeit</strong></td>
-<td><code dir="auto">M203</code> E</td>
-</tr>
-</tbody>
-</table>
+<p>Die Grenzen liest Swiftlet über OctoPrint aus der Firmware:</p>
+<ol>
+<li>Schalte den Drucker ein und verbinde ihn. Lies die Werte möglichst vor dem ersten Druck aus: Ein Druck kann sie bis zum Neustart ändern.</li>
+<li>Klicke unter <strong>Verbindung</strong> neben <strong>Firmware</strong> auf <strong>Abgleichen …</strong>.</li>
+<li>Hake an, was du übernehmen willst, und klicke auf <strong>Übernehmen</strong>.</li>
+</ol>
+<p>Swiftlet liest Beschleunigung, Jerk oder Junction Deviation, Geschwindigkeiten und den Z-Vollschritt. Bögen und Firmware-Retraction schlägt es
+zum Abschalten vor, wenn die Firmware sie nicht kann. Fehlt Linear Advance, steht es unter der Liste. <strong>Bauraum</strong>, <strong>Düsendurchmesser</strong> und die
+Temperaturgrenzen nennt Marlin nicht, die trägst du selbst ein.</p>
 <p>Makros wie <code dir="auto">PRINT_START</code> kennt Marlin nicht. Schreibe die Befehle einzeln in den <strong>Start-G-Code</strong>. Für ein gespeichertes Bettnetz gehört
 <code dir="auto">M420 S1</code> nach <code dir="auto">G28</code>, zum Abtasten vor jedem Druck <code dir="auto">G29</code>.</p>
+<p>Start- und End-G-Code aus PrusaSlicer enthält oft Bedingungen (<code dir="auto">{if …}</code>) und Rechnungen (<code dir="auto">{a - b}</code>). Swiftlet wertet beides nicht aus: Lass nur
+die Zeilen stehen, die für deinen Drucker gelten.</p>
 <table>
 <thead>
 <tr>
@@ -259,7 +238,7 @@ Feld <code dir="auto">PAUSE</code> aufruft.</p>
 <li><strong>Extruder</strong>: Direct Drive oder Bowden. Bowden braucht längere Retraction; danach richten sich die Hinweise zur Retraction-Länge.</li>
 <li><strong>Z-Vollschritt</strong>: Weg der Z-Achse je Motor-Vollschritt (<code dir="auto">rotation_distance</code> ÷ Vollschritte, kommt mit dem Abgleich der printer.cfg; in Marlin Microsteps ÷ <code dir="auto">M92</code> Z). Für die Hinweise zur Schichthöhe, auch ohne verbundenen Drucker, und für adaptive Schichten mit <strong>Im Z-Raster</strong>; 0 = unbekannt.</li>
 <li><strong>Leistung</strong>: mittlere Leistungsaufnahme beim Drucken, für die Stromkosten. Mit einem <a href="#stromkosten">Stromzähler</a> gelten die gemessenen Werte.</li>
-<li><strong>Bewegung</strong> und <strong>Grenzen</strong>: Werte aus der printer.cfg oder aus <code dir="auto">M503</code>. Bewegung geht in die Druckzeit ein, Grenzen prüft Swiftlet
+<li><strong>Bewegung</strong> und <strong>Grenzen</strong>: Werte aus der printer.cfg oder der Firmware. Bewegung geht in die Druckzeit ein, Grenzen prüft Swiftlet
 vor dem Slicen. Siehe <a href="/swiftlet-doku/engine/profile/">Profile und Grenzen</a>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="drucker-verwalten">Drucker verwalten</h2><a class="sl-anchor-link" href="#drucker-verwalten"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Drucker verwalten“</span></a></div>
