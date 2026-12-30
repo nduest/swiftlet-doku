@@ -79,6 +79,31 @@
 </tbody>
 </table>
 <p>Jedes Profil ist vollständig und hängt von keinem anderen ab. „Duplizieren“ kopiert alle Werte.</p>
+<p><strong>Je Drucker verschieden.</strong> Hotend und Extruder bestimmen, wie ein Filament fließt. Diese Werte speichert das Filament
+deshalb für jeden Drucker, alle anderen einmal:</p>
+<table>
+<thead>
+<tr>
+<th>Gruppe</th>
+<th>Je Drucker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperaturen</td>
+<td>Düse, Düse erste Schicht</td>
+</tr>
+<tr>
+<td>Extrusion</td>
+<td>Flow-Faktor, Pressure Advance, max. Volumenstrom</td>
+</tr>
+<tr>
+<td>Retraction</td>
+<td>alle</td>
+</tr>
+</tbody>
+</table>
+<p>Ein Druckprofil gilt für alle Drucker oder nur für die zugeordneten. Sind alle zugeordneten gelöscht, gilt es wieder für alle.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="speichern-und-laden">Speichern und Laden</h2><a class="sl-anchor-link" href="#speichern-und-laden"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Speichern und Laden“</span></a></div>
 <p>Alle Profile liegen in <code dir="auto">~/Library/Application Support/Swiftlet/profiles.json</code>. Der API-Key liegt im Schlüsselbund. Beim Laden:</p>
 <ol>
@@ -176,7 +201,7 @@
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="versionen">Versionen</h2><a class="sl-anchor-link" href="#versionen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Versionen“</span></a></div>
 <p>Jedes Sichern legt eine Version des ganzen Profils an, höchstens 100 je Profil. „Verlauf“ zeigt sie nach Tagen, mit den geänderten Feldern. <strong>Wiederherstellen</strong> setzt die alten Werte und legt dabei
-eine neue Version an. Der Verlauf bleibt vollständig.</p>
+eine neue Version an. Name und zugeordnete Drucker bleiben. Der Verlauf bleibt vollständig.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="export-und-import">Export und Import</h2><a class="sl-anchor-link" href="#export-und-import"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Export und Import“</span></a></div>
 <p>Exportiert wird ein Profil mit seinem Verlauf. Beim Import entscheidet die ID des Profils, nicht der Name:</p>
 <table>
