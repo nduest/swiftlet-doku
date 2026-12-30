@@ -99,7 +99,8 @@ Temperaturgrenzen nennt Marlin nicht, die trägst du selbst ein.</p>
 <p>Makros wie <code dir="auto">PRINT_START</code> kennt Marlin nicht. Schreibe die Befehle einzeln in den <strong>Start-G-Code</strong>. Für ein gespeichertes Bettnetz gehört
 <code dir="auto">M420 S1</code> nach <code dir="auto">G28</code>, zum Abtasten vor jedem Druck <code dir="auto">G29</code>.</p>
 <p>Start- und End-G-Code aus PrusaSlicer enthält oft Bedingungen (<code dir="auto">{if …}</code>) und Rechnungen (<code dir="auto">{a - b}</code>). Swiftlet wertet beides nicht aus: Lass nur
-die Zeilen stehen, die für deinen Drucker gelten.</p>
+die Zeilen stehen, die für deinen Drucker gelten. Damit ein Prusa mit <code dir="auto">G80</code> nur die Druckfläche abtastet, schreibe:</p>
+<div class="expressive-code"><link rel="stylesheet" href="/swiftlet-doku/_astro/ec.w36nc.css"><script type="module" src="/swiftlet-doku/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="gcode"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">G80 X{first_layer_print_min[0]} Y{first_layer_print_min[1]} W{first_layer_print_size[0]} H{first_layer_print_size[1]}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="In Zwischenablage kopieren" data-copied="Kopiert!" data-code="G80 X{first_layer_print_min[0]} Y{first_layer_print_min[1]} W{first_layer_print_size[0]} H{first_layer_print_size[1]}"><div></div></button></div></figure></div>
 <table>
 <thead>
 <tr>
