@@ -69,9 +69,9 @@ Spule nicht reicht oder ihr Material nicht zum Filament passt.</p>
 <li>
 <p>Wähle:</p>
 <ul>
-<li><strong>Hochladen</strong> (Zeilenschalter): legt den G-Code auf dem Drucker ab. Gestartet wird er dort, etwa in Mainsail
-oder Fluidd.</li>
-<li><strong>Hochladen und drucken</strong>: fragt im selben Fenster noch einmal, ob das Druckbett frei ist, und zeigt dazu das Kamerabild des Druckers, falls Moonraker eine Webcam kennt. Erst <strong>Drucken</strong> startet den Druck,
+<li><strong>Hochladen</strong> (Zeilenschalter): legt den G-Code auf dem Drucker ab. Gestartet wird er dort, etwa in OctoPrint,
+Mainsail oder Fluidd.</li>
+<li><strong>Hochladen und drucken</strong>: fragt im selben Fenster noch einmal, ob das Druckbett frei ist, und zeigt dazu das Kamerabild des Druckers, falls eine Kamera eingerichtet ist. Erst <strong>Drucken</strong> startet den Druck,
 <strong>Nur hochladen</strong> (Zeilenschalter) legt die Datei nur ab.</li>
 <li><strong>G-Code exportieren …</strong>: sichert die Datei stattdessen auf dem Mac.</li>
 </ul>
@@ -82,10 +82,10 @@ oder Fluidd.</li>
 <p>Ist der Drucker belegt oder nicht bereit, wird die Datei hochgeladen, der Druck startet aber nicht. Hat Klipper gestoppt, etwa nach einem
 Not-Aus, zeigt der Drucker in der Symbolleiste den Grund.
 Zeichen wie Klammern, <code dir="auto">+</code> oder <code dir="auto">#</code> ersetzt der Dateiname durch <code dir="auto">_</code>. Schließt du das Fenster während des Hochladens, fragt Swiftlet nach.</p>
-<p>Ist der Drucker nicht erreichbar, bietet Swiftlet <strong>G-Code exportieren …</strong> an, ohne Moonraker-URL zusätzlich
+<p>Ist der Drucker nicht erreichbar, bietet Swiftlet <strong>G-Code exportieren …</strong> an, ohne Adresse zusätzlich
 <strong>Drucker einrichten …</strong>.</p>
 <p>Ist der Drucker an seiner <a href="/swiftlet-doku/anleitung/drucker/#steckdose-%C3%BCber-home-assistant">Steckdose</a> ausgeschaltet, heißt die Standardtaste
-<strong>Einschalten und hochladen</strong>. Swiftlet wartet, bis Klipper bereit ist, und lädt dann hoch. Den Druck startest du danach selbst.</p>
+<strong>Einschalten und hochladen</strong>. Swiftlet wartet, bis der Drucker bereit ist, und lädt dann hoch. Den Druck startest du danach selbst.</p>
 <p>Den Namen der Datei bildet eine Vorlage, standardmäßig der Modellname. Siehe
 <a href="/swiftlet-doku/anleitung/app-einstellungen/#g-code">Swiftlet-Einstellungen</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="g-code-als-datei-sichern">G-Code als Datei sichern</h2><a class="sl-anchor-link" href="#g-code-als-datei-sichern"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „G-Code als Datei sichern“</span></a></div>
@@ -100,30 +100,30 @@ Dann fährt es den Rechner des Druckers herunter und schaltet zuletzt den Strom 
 Scheitert ein Schritt, bleibt der Strom an.</li>
 </ul>
 <p>Während eines Drucks oder einer Pause lässt sich der Drucker nicht ausschalten. Lass Swiftlet beim Ausschalten geöffnet, bis der Drucker aus ist.</p>
-<p>Antwortet Moonraker nicht oder hat Klipper gestoppt, ist die Düsentemperatur unbekannt, und <strong>Ausschalten …</strong> geht nicht.
+<p>Antwortet der Drucker nicht oder hat Klipper gestoppt, ist die Düsentemperatur unbekannt, und <strong>Ausschalten …</strong> geht nicht.
 Hat Klipper gestoppt, starte es zuerst in der Weboberfläche neu.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="druck-überwachen">Druck überwachen</h2><a class="sl-anchor-link" href="#druck-überwachen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Druck überwachen“</span></a></div>
 <p>Klicke in der Symbolleiste auf den Druckernamen oder wähle <strong>Drucker > Druckerstatus</strong>. Das Fenster zeigt:</p>
 <ul>
 <li>Düsen- und Betttemperatur, jeweils Ist und Soll</li>
 <li>die aktuelle Leistung, wenn seine <a href="/swiftlet-doku/anleitung/drucker/#steckdose-%C3%BCber-home-assistant">Steckdose</a> sie misst</li>
-<li>die eingelegte Spule, wenn Moonraker Spoolman kennt</li>
-<li>das Kamerabild, wenn Moonraker eine Kamera kennt; ein Klick vergrößert es</li>
+<li>die eingelegte Spule, wenn Spoolman eingerichtet ist</li>
+<li>das Kamerabild, wenn eine Kamera eingerichtet ist; ein Klick vergrößert es</li>
 <li>Dateiname, Fortschritt, Schicht und die voraussichtliche Fertigzeit</li>
 <li><strong>Pausieren</strong> bzw. <strong>Fortsetzen</strong> und <strong>Abbrechen …</strong></li>
 <li>ohne laufenden Druck den neuesten Druck, dessen Datei noch auf dem Drucker liegt, mit <strong>Erneut drucken …</strong>
 Swiftlet fragt vorher, ob das Druckbett frei ist; die Eingabetaste bricht ab. Mit <a href="/swiftlet-doku/anleitung/drucker/#stromkosten">Stromzähler</a> steht dort auch der Verbrauch.</li>
-<li>den Kompass, der die Weboberfläche des Druckers öffnet, etwa Mainsail oder Fluidd</li>
+<li>den Kompass, der die Weboberfläche des Druckers öffnet, etwa OctoPrint, Mainsail oder Fluidd</li>
 </ul>
 <p>Die Restzeit beruht auf der <a href="/swiftlet-doku/anleitung/vorschau/#ergebnis">korrigierten Schätzung</a> für diesen Drucker und, zum Ende hin zunehmend, auf
-dem bisherigen Tempo. Dateien aus anderen Slicern bekommen die Restzeit von Klipper.</p>
+dem bisherigen Tempo. Dateien aus anderen Slicern bekommen die Restzeit aus Fortschritt und Dauer.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="spule-spoolman">Spule (Spoolman)</h3><a class="sl-anchor-link" href="#spule-spoolman"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Spule (Spoolman)“</span></a></div>
-<p>Ist in Moonraker <a href="https://github.com/Donkie/Spoolman">Spoolman</a> eingerichtet (<code dir="auto">[spoolman]</code> in <code dir="auto">moonraker.conf</code>),
-wählst du unter <strong>Spule</strong> die eingelegte Rolle, mit Farbe und Restgewicht. Moonraker bucht den Verbrauch beim
-Drucken ab.</p>
+<p>Ist in Moonraker <a href="https://github.com/Donkie/Spoolman">Spoolman</a> eingerichtet (<code dir="auto">[spoolman]</code> in <code dir="auto">moonraker.conf</code>) oder in
+OctoPrint das Plugin „Spoolman“, wählst du unter <strong>Spule</strong> die eingelegte Rolle, mit Farbe und Restgewicht. Der Verbrauch wird beim
+Drucken abgebucht.</p>
 <ul>
 <li>Modell, Vorschau und das Vorschaubild im G-Code zeigen die Farbe der Spule statt der des Filamentprofils.</li>
-<li>Wechselst du die Spule in Mainsail oder Fluidd, folgt Swiftlet nach wenigen Sekunden.</li>
+<li>Wechselst du die Spule in der Weboberfläche, folgt Swiftlet kurz darauf.</li>
 <li>Reicht die Spule nicht („Spule reicht nicht: 85 g fehlen“) oder passt ihr Material nicht zum Filamentprofil, steht
 das nach dem Slicen bei den Hinweisen in der Symbolleiste. Das Gewicht rechnet mit der Dichte der Spule, Sorten wie
 „PLA+“ oder „PETG-CF“ zählen als PLA bzw. PETG. Passt das Material nicht und gibt es ein Filamentprofil der
@@ -143,5 +143,5 @@ Swiftlet das als Mitteilung. Die Erlaubnis dafür fragt macOS beim ersten Druck 
 <a href="/swiftlet-doku/anleitung/app-einstellungen/#mitteilungen-und-druckstatus">Swiftlet-Einstellungen</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="druck-abbrechen">Druck abbrechen</h2><a class="sl-anchor-link" href="#druck-abbrechen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Druck abbrechen“</span></a></div>
 <p>Klicke auf <strong>Abbrechen …</strong> (oder <strong>Drucker > Druck abbrechen …</strong>) und bestätige. Ein abgebrochener Druck lässt sich nicht fortsetzen.</p>
-<p>Um nur ein Objekt abzubrechen, nutze Exclude Object in Mainsail oder Fluidd. Dafür muss <strong>Exclude Object</strong> in den
+<p>Um nur ein Objekt abzubrechen, nutze Exclude Object in Mainsail oder Fluidd, in OctoPrint das Plugin „Cancel Objects“. Dafür muss <strong>Exclude Object</strong> in den
 <a href="/swiftlet-doku/anleitung/drucker/#klipper-funktionen">Druckereinstellungen</a> an sein.</p></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/swiftlet-doku/anleitung/drucker/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Vorherige Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Drucker einrichten</span></span></a><a href="/swiftlet-doku/anleitung/kalibrieren/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Nächste Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Kalibrieren</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>

@@ -66,7 +66,7 @@
 <tbody>
 <tr>
 <td>Drucker</td>
-<td>Bauraum, Düse, Bewegungsgrenzen, Klipper-Funktionen, Moonraker, Start- und End-G-Code</td>
+<td>Bauraum, Düse, Bewegungsgrenzen, Firmware und ihre Funktionen, Verbindung, Start- und End-G-Code</td>
 </tr>
 <tr>
 <td>Filament</td>
@@ -80,7 +80,7 @@
 </table>
 <p>Jedes Profil ist vollständig und hängt von keinem anderen ab. „Duplizieren“ kopiert alle Werte.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="speichern-und-laden">Speichern und Laden</h2><a class="sl-anchor-link" href="#speichern-und-laden"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Speichern und Laden“</span></a></div>
-<p>Alle Profile liegen in <code dir="auto">~/Library/Application Support/Swiftlet/profiles.json</code>. Der Moonraker-API-Key liegt im Schlüsselbund. Beim Laden:</p>
+<p>Alle Profile liegen in <code dir="auto">~/Library/Application Support/Swiftlet/profiles.json</code>. Der API-Key liegt im Schlüsselbund. Beim Laden:</p>
 <ol>
 <li><strong>Ergänzen:</strong> Felder, die ein älteres Profil nicht kennt, bekommen den heutigen Standardwert. Ausnahme: Druckprofile aus der Zeit vor Arachne behalten klassische Wände.</li>
 <li><strong>Begrenzen:</strong> Werte außerhalb des erlaubten Bereichs werden auf die Grenze gesetzt.</li>
@@ -120,7 +120,7 @@
 <tr>
 <td>Querschnitt</td>
 <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>≤</mo><msub><mi>A</mi><mtext>max</mtext></msub></mrow><annotation encoding="application/x-tex">A \le A_\text{max}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">max</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
-<td>Klipper bricht den Druck ab</td>
+<td>Klipper bricht den Druck ab, Marlin prüft das nicht</td>
 <td>≤ 0,64 mm²</td>
 </tr>
 <tr>
@@ -132,13 +132,13 @@
 <tr>
 <td>Düsentemperatur</td>
 <td><code dir="auto">min_extrude_temp</code> bis <code dir="auto">max_temp</code></td>
-<td>Klipper extrudiert außerhalb nicht oder lehnt ab</td>
+<td>Der Drucker extrudiert außerhalb nicht oder lehnt ab</td>
 <td>–</td>
 </tr>
 <tr>
 <td>Betttemperatur</td>
 <td>≤ <code dir="auto">max_temp</code> in <code dir="auto">[heater_bed]</code></td>
-<td>Klipper lehnt höhere Werte ab</td>
+<td>Der Drucker lehnt höhere Werte ab</td>
 <td>–</td>
 </tr>
 <tr>

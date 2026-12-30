@@ -86,7 +86,7 @@
 </tr>
 <tr>
 <td>Pressure Advance</td>
-<td>Linien langsam – schnell – langsam, <code dir="auto">SET_PRESSURE_ADVANCE</code> je Linie</td>
+<td>Linien langsam – schnell – langsam, <code dir="auto">SET_PRESSURE_ADVANCE</code> (Marlin <code dir="auto">M900</code>) je Linie</td>
 <td>Nummer der gleichmäßigsten Linie</td>
 <td>Start + (Nummer − 1) × Schritt</td>
 </tr>
@@ -156,13 +156,13 @@ verschieben, weitere Objekte blockieren das Slicen. Ist der Testdruck fertig und
 <li>Direct Drive: 0 bis 0,08 in Schritten von 0,005. Bowden: 0 bis 1 in Schritten von 0,05.</li>
 <li>Die Linien drucken mit Tempo und Beschleunigung der Außenwand, die langsamen Abschnitte mit einem Viertel des Tempos, höchstens dem der ersten
 Schicht. Der max. Volumenstrom des Filaments gilt auch hier.</li>
-<li>Nach dem Test gilt wieder der Wert des Filaments, bei 0 der aus der printer.cfg des verbundenen Druckers.</li>
+<li>Nach dem Test gilt wieder der Wert des Filaments, bei 0 der aus der printer.cfg des verbundenen Druckers. In Marlin bleibt bei 0 der letzte Testwert bis zum Neustart oder <code dir="auto">M501</code>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h3"><h3 id="retraction">Retraction</h3><a class="sl-anchor-link" href="#retraction"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Retraction“</span></a></div>
 <ul>
 <li>Direct Drive: ab 0,2 mm in Schritten von 0,2 mm. Bowden: ab 1 mm in Schritten von 0,5 mm.</li>
 <li>Fäden entstehen zwischen den Innenseiten der Säulen.</li>
-<li>Mit Firmware-Retraction setzt jede Stufe <code dir="auto">SET_RETRACTION</code>.</li>
+<li>Mit Firmware-Retraction setzt jede Stufe <code dir="auto">SET_RETRACTION</code> (Marlin <code dir="auto">M207</code>).</li>
 </ul>
 <div class="sl-heading-wrapper level-h3"><h3 id="volumenstrom">Volumenstrom</h3><a class="sl-anchor-link" href="#volumenstrom"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Volumenstrom“</span></a></div>
 <ul>
@@ -192,6 +192,8 @@ Streben zu den Ecken, vier Löcher (5, 8, 11, 14 mm) und hinten eine Wand mit St
 In der Klipper-Konsole ausführen (Klipper startet neu). Braucht <code dir="auto">[skew_correction]</code> in der printer.cfg; wirksam wird er mit
 <code dir="auto">SKEW_PROFILE LOAD=swiftlet</code> in PRINT_START nach <code dir="auto">G28</code>. Der Rahmen selbst druckt mit <code dir="auto">SET_SKEW CLEAR=1</code>, damit eine geladene
 Korrektur die Messung nicht verdeckt; sie bleibt aus, bis PRINT_START sie wieder lädt oder Klipper neu startet.</p>
+<p>Für Marlin zeigt der Reiter <code dir="auto">M852 I…</code> und <code dir="auto">M500</code> für das Terminal von OctoPrint. Braucht <code dir="auto">SKEW_CORRECTION_GCODE</code>. Der Rahmen druckt mit
+<code dir="auto">M852 I0</code>; die gespeicherte Korrektur gilt wieder nach einem Neustart oder <code dir="auto">M501</code>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="schrumpfung-und-konturausgleich">Schrumpfung und Konturausgleich</h2><a class="sl-anchor-link" href="#schrumpfung-und-konturausgleich"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Schrumpfung und Konturausgleich“</span></a></div>
 <p>Ein Messbeispiel mit dem Maßrahmen (90 mm) ergab: <strong>gemessen = 0,9955 × Soll − 0,13 mm</strong>. Die Abweichung hat zwei Anteile:</p>
 <ol>

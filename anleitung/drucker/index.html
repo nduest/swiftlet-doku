@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Drucker einrichten | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/anleitung/drucker/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Drucker einrichten"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/anleitung/drucker/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Drucker anlegen, mit Moonraker verbinden, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Drucker anlegen, mit Moonraker verbinden, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code."/><script>
+<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Drucker einrichten | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/anleitung/drucker/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Drucker einrichten"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/anleitung/drucker/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Drucker anlegen, mit Moonraker oder OctoPrint verbinden, Klipper oder Marlin wählen, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Drucker anlegen, mit Moonraker oder OctoPrint verbinden, Klipper oder Marlin wählen, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -55,26 +55,101 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Farbschema wählen</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dunkel</option><option value="light" data-astro-cid-2z5xp7gb>Hell</option><option value="auto" selected data-astro-cid-2z5xp7gb>System</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div><div class="sw-filter"><label class="sw-filter__field"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M4.5 8h7M7 12h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg><input type="search" placeholder="Filtern" aria-label="Seiten filtern" autocomplete="off" spellcheck="false"></label><kbd class="sw-filter__key" aria-hidden="true">/</kbd></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="anleitung"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/anleitung/erste-schritte/">Anleitung</a><span aria-hidden="true">/</span><span>Drucker einrichten</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Drucker einrichten</h1><p class="sw-hero__abstract">Drucker anlegen, mit Moonraker verbinden, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.DyPgyMZd.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Drucker richtest du einmal ein: <strong>Swiftlet > Einstellungen …</strong> (⌘,). Die Drucker stehen in der Seitenleiste
+	})();</script></div></div><div class="sw-filter"><label class="sw-filter__field"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M4.5 8h7M7 12h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path></svg><input type="search" placeholder="Filtern" aria-label="Seiten filtern" autocomplete="off" spellcheck="false"></label><kbd class="sw-filter__key" aria-hidden="true">/</kbd></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="anleitung"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/anleitung/erste-schritte/">Anleitung</a><span aria-hidden="true">/</span><span>Drucker einrichten</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Drucker einrichten</h1><p class="sw-hero__abstract">Drucker anlegen, mit Moonraker oder OctoPrint verbinden, Klipper oder Marlin wählen, über eine Steckdose in Home Assistant schalten, mit der printer.cfg abgleichen, Input Shaper auswerten, Start-, End- und Pause-G-Code.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.DyPgyMZd.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Drucker richtest du einmal ein: <strong>Swiftlet > Einstellungen …</strong> (⌘,). Die Drucker stehen in der Seitenleiste
 unter <strong>Drucker</strong>. Änderungen gelten sofort.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="drucker-anlegen">Drucker anlegen</h2><a class="sl-anchor-link" href="#drucker-anlegen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Drucker anlegen“</span></a></div>
 <ol>
 <li>Klicke unten in der Seitenleiste auf <strong>+</strong> (<strong>Neuer Drucker</strong>) oder wähle <strong>⋯ > Duplizieren</strong>.</li>
-<li>Trage ganz oben unter <strong>Verbindung</strong> die <strong>Moonraker-URL</strong> ein, etwa <code dir="auto">192.168.1.20</code> oder <code dir="auto">drucker.local:7125</code>;
-<code dir="auto">http://</code> ergänzt Swiftlet selbst.</li>
-<li>Bei einem neuen Drucker öffnet Swiftlet beim ersten Verbinden den <a href="#mit-der-printercfg-abgleichen">Abgleich mit der printer.cfg</a>:
-Bauraum, Düse und Grenzen kommen von dort. Ohne Moonraker gibst du <strong>Bauraum</strong> und <strong>Düsendurchmesser</strong> selbst ein.</li>
-<li>Ist Moonraker mit API-Key geschützt, trage ihn unter <strong>API-Key</strong> ein. Swiftlet legt ihn im Schlüsselbund ab, nicht
+<li>Wähle die <strong>Firmware</strong>: Klipper oder <a href="#marlin">Marlin</a>.</li>
+<li>Wähle unter <strong>Verbinden über</strong> Moonraker oder <a href="#octoprint">OctoPrint</a> und trage die <strong>Adresse</strong> ein, etwa <code dir="auto">192.168.1.20</code>,
+<code dir="auto">drucker.local:7125</code> oder <code dir="auto">octopi.local</code>; <code dir="auto">http://</code> ergänzt Swiftlet selbst.</li>
+<li>OctoPrint braucht immer einen <strong>API-Key</strong>, Moonraker nur, wenn es damit geschützt ist. Swiftlet legt ihn im Schlüsselbund ab, nicht
 in den Profilen.</li>
-<li>Für den Drucker in der Symbolleiste zeigt <strong>Status</strong>, ob Swiftlet ihn erreicht, und die Klipper-Version.</li>
-<li>Soll nach dem Hochladen Mainsail oder Fluidd aufgehen, schalte <strong>Nach dem Hochladen Weboberfläche öffnen</strong> ein.</li>
+<li>Bei einem neuen Klipper-Drucker öffnet Swiftlet beim ersten Verbinden über Moonraker den <a href="#mit-der-printercfg-abgleichen">Abgleich mit der printer.cfg</a>:
+Bauraum, Düse und Grenzen kommen von dort. Sonst gibst du <strong>Bauraum</strong> und <strong>Düsendurchmesser</strong> selbst ein.</li>
+<li>Für den Drucker in der Symbolleiste zeigt <strong>Status</strong>, ob Swiftlet ihn erreicht, und die Version von Klipper oder OctoPrint.</li>
+<li>Soll nach dem Hochladen OctoPrint, Mainsail oder Fluidd aufgehen, schalte <strong>Nach dem Hochladen Weboberfläche öffnen</strong> ein.</li>
 </ol>
 <p>Den Drucker für den nächsten Druck wählst du in der Symbolleiste: Klicke auf den Druckernamen und wähle ihn aus.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="nach-einem-update-fragt-macos-nach-dem-schlüsselbund">Nach einem Update fragt macOS nach dem Schlüsselbund</h3><a class="sl-anchor-link" href="#nach-einem-update-fragt-macos-nach-dem-schlüsselbund"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Nach einem Update fragt macOS nach dem Schlüsselbund“</span></a></div>
 <p>macOS hält eine aktualisierte Fassung von Swiftlet für ein anderes Programm und fragt, ob sie den API-Key oder Zugriffstoken lesen darf.
 Gib das Passwort deines Mac-Benutzers ein und klicke auf <strong>Immer erlauben</strong>. Klickst du auf <strong>Ablehnen</strong>, trage den Schlüssel in den
 Druckereinstellungen neu ein.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="octoprint">OctoPrint</h2><a class="sl-anchor-link" href="#octoprint"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „OctoPrint“</span></a></div>
+<p>Den API-Key legst du in OctoPrint unter <strong>Einstellungen > Anwendungsschlüssel</strong> an.</p>
+<ul>
+<li><strong>Schicht und gelernte Druckzeit</strong> kennt Swiftlet bei Dateien, die es selbst hochgeladen hat.</li>
+<li><strong>Verbinden</strong>: Hat OctoPrint keine Verbindung zum Drucker, steht der Knopf im Druckerfenster. Schaltet Swiftlet den Drucker über die
+<a href="#steckdose-%C3%BCber-home-assistant">Steckdose</a> ein, verbindet es ihn selbst.</li>
+<li><strong>Kamera</strong>: das Bild der in OctoPrint eingerichteten Kamera.</li>
+<li><strong>Spoolman</strong>: über das OctoPrint-Plugin „Spoolman“.</li>
+<li><strong>Einzelne Teile abbrechen</strong>: über das OctoPrint-Plugin „Cancel Objects“.</li>
+<li><strong>Ausschalten</strong>: braucht unter <strong>Einstellungen > Server</strong> den Befehl zum Herunterfahren. OctoPi bringt ihn mit.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="marlin">Marlin</h2><a class="sl-anchor-link" href="#marlin"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Marlin“</span></a></div>
+<p>Die Grenzen des Druckers zeigt <code dir="auto">M503</code> im Terminal von OctoPrint. Trage sie unter <strong>Bewegung</strong> und <strong>Grenzen</strong> ein, sonst stimmt die
+Druckzeit nicht:</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>Marlin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Max. Beschleunigung</strong></td>
+<td>der kleinere Wert aus <code dir="auto">M201</code> X/Y und <code dir="auto">M204</code> P</td>
+</tr>
+<tr>
+<td><strong>Jerk X/Y</strong></td>
+<td><code dir="auto">M205</code> X/Y</td>
+</tr>
+<tr>
+<td><strong>Junction Deviation</strong></td>
+<td><code dir="auto">M205</code> J, falls dort J statt X und Y steht</td>
+</tr>
+<tr>
+<td><strong>Max. Geschwindigkeit</strong>, <strong>Max. Z-Geschwindigkeit</strong></td>
+<td><code dir="auto">M203</code> X/Y und Z</td>
+</tr>
+<tr>
+<td><strong>Max. Retraction-Geschwindigkeit</strong></td>
+<td><code dir="auto">M203</code> E</td>
+</tr>
+</tbody>
+</table>
+<p>Makros wie <code dir="auto">PRINT_START</code> kennt Marlin nicht. Schreibe die Befehle einzeln in den <strong>Start-G-Code</strong>. Für ein gespeichertes Bettnetz gehört
+<code dir="auto">M420 S1</code> nach <code dir="auto">G28</code>, zum Abtasten vor jedem Druck <code dir="auto">G29</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Marlin-Funktion</th>
+<th>Wirkung</th>
+<th>Braucht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exclude Object</strong></td>
+<td>Einzelne Objekte lassen sich während des Drucks abbrechen (<code dir="auto">M486</code>)</td>
+<td><code dir="auto">CANCEL_OBJECTS</code> oder das OctoPrint-Plugin „Cancel Objects“</td>
+</tr>
+<tr>
+<td><strong>Firmware-Retraction (G10/G11)</strong></td>
+<td><code dir="auto">G10</code>/<code dir="auto">G11</code> statt E-Bewegungen, Werte vom Filament per <code dir="auto">M207</code></td>
+<td><code dir="auto">FWRETRACT</code></td>
+</tr>
+<tr>
+<td><strong>Bögen (G2/G3)</strong></td>
+<td>Runde Linien als Bogen. Hilft, wenn der Drucker in Rundungen stockt, weil über USB zu viele kurze Strecken kommen</td>
+<td><code dir="auto">ARC_SUPPORT</code>, ab Werk an</td>
+</tr>
+</tbody>
+</table>
+<p>Pressure Advance heißt in Marlin Linear Advance (<code dir="auto">M900 K</code>, braucht <code dir="auto">LIN_ADVANCE</code>).</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="mit-der-printercfg-abgleichen">Mit der printer.cfg abgleichen</h2><a class="sl-anchor-link" href="#mit-der-printercfg-abgleichen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Mit der printer.cfg abgleichen“</span></a></div>
+<p>Für Klipper-Drucker über Moonraker.</p>
 <p>Swiftlet kann die Grenzen des Druckers aus der Klipper-Konfiguration übernehmen: Bettgröße, Düse, Beschleunigung,
 Geschwindigkeiten, Temperaturgrenzen, <code dir="auto">max_extrude_cross_section</code> und die Klipper-Funktionen.</p>
 <ol>
@@ -118,6 +193,7 @@ umgebaut, setzt der Pfeil daneben die Messung zurück. Swiftlet lernt dann ab de
 <p>Den Verbrauch des letzten Drucks zeigt das Druckerfenster, den erwarteten das Fenster <strong>Druckzeit</strong>. Drucke der letzten zehn Tage
 holt Swiftlet nach, auch wenn es beim Drucken nicht lief. Den <a href="/swiftlet-doku/anleitung/app-einstellungen/#kosten">Strompreis</a> trägst du in den Einstellungen ein.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="input-shaper-auswerten">Input Shaper auswerten</h2><a class="sl-anchor-link" href="#input-shaper-auswerten"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Input Shaper auswerten“</span></a></div>
+<p>Für Klipper-Drucker über Moonraker.</p>
 <p>Swiftlet wertet die letzte Resonanzmessung (<code dir="auto">SHAPER_CALIBRATE</code>) aus und empfiehlt Werte für die printer.cfg:
 Shaper und Frequenz je Achse und die höchste Beschleunigung, bei der Ecken scharf bleiben (<code dir="auto">max_accel</code>).
 Die Werte stimmen mit der Konsolenausgabe von Kalico überein.</p>
@@ -176,13 +252,14 @@ Adaptive Mesh. Siehe <a href="/swiftlet-doku/engine/gcode/">G-Code</a>.</p>
 etwa <code dir="auto">M600</code> oder ein eigenes Makro, davor eine Meldung wie <code dir="auto">M117 Magnete einlegen</code>. Zusätzlich gibt es <code dir="auto">{layer_num}</code>
 (Schicht ab 0) und <code dir="auto">{layer_z}</code>. Leer fügt nichts ein. Die Warnung zu <code dir="auto">[pause_resume]</code> gibt es nur, wenn das
 Feld <code dir="auto">PAUSE</code> aufruft.</p>
+<p>Mit Marlin parkt der mitgelieferte Pause-G-Code den Kopf und wartet mit <code dir="auto">M0</code>. <strong>Fortsetzen</strong> druckt an derselben Stelle weiter.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="weitere-werte">Weitere Werte</h2><a class="sl-anchor-link" href="#weitere-werte"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Weitere Werte“</span></a></div>
 <ul>
 <li><strong>Druckplatte</strong>: Darstellung des Betts; bei glattem PEI warnt die Problemliste vor PETG und TPU.</li>
 <li><strong>Extruder</strong>: Direct Drive oder Bowden. Bowden braucht längere Retraction; danach richten sich die Hinweise zur Retraction-Länge.</li>
-<li><strong>Z-Vollschritt</strong>: Weg der Z-Achse je Motor-Vollschritt (<code dir="auto">rotation_distance</code> ÷ Vollschritte, kommt mit dem Abgleich der printer.cfg). Für die Hinweise zur Schichthöhe, auch ohne verbundenen Drucker, und für adaptive Schichten mit <strong>Im Z-Raster</strong>; 0 = unbekannt.</li>
+<li><strong>Z-Vollschritt</strong>: Weg der Z-Achse je Motor-Vollschritt (<code dir="auto">rotation_distance</code> ÷ Vollschritte, kommt mit dem Abgleich der printer.cfg; in Marlin Microsteps ÷ <code dir="auto">M92</code> Z). Für die Hinweise zur Schichthöhe, auch ohne verbundenen Drucker, und für adaptive Schichten mit <strong>Im Z-Raster</strong>; 0 = unbekannt.</li>
 <li><strong>Leistung</strong>: mittlere Leistungsaufnahme beim Drucken, für die Stromkosten. Mit einem <a href="#stromkosten">Stromzähler</a> gelten die gemessenen Werte.</li>
-<li><strong>Bewegung</strong> und <strong>Grenzen</strong>: Werte aus der printer.cfg. Bewegung geht in die Druckzeit ein, Grenzen prüft Swiftlet
+<li><strong>Bewegung</strong> und <strong>Grenzen</strong>: Werte aus der printer.cfg oder aus <code dir="auto">M503</code>. Bewegung geht in die Druckzeit ein, Grenzen prüft Swiftlet
 vor dem Slicen. Siehe <a href="/swiftlet-doku/engine/profile/">Profile und Grenzen</a>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="drucker-verwalten">Drucker verwalten</h2><a class="sl-anchor-link" href="#drucker-verwalten"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Drucker verwalten“</span></a></div>
