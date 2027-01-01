@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.DbjURQ8d.js";document.querySelector(`sw-druck`)&&e(()=>import(`./druck.BABnPLnF.js`),[]);
