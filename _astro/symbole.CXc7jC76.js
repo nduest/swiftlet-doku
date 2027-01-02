@@ -1,0 +1,1 @@
+var e={play:`M5 3.5v9l7.5-4.5z`,pause:`M5 3.5h2v9H5zM9 3.5h2v9H9z`,neu:`M12.5 8A4.5 4.5 0 1 1 8 3.5h2M8.2 1.4 10.3 3.5 8.2 5.6`};export{e as t};
