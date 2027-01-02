@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Objekte anordnen | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/anleitung/objekte/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Objekte anordnen"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/anleitung/objekte/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Modelle hinzufügen, auswählen, bewegen, drehen, skalieren und aufs Bett legen."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Modelle hinzufügen, auswählen, bewegen, drehen, skalieren und aufs Bett legen."/><script>
+<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Objekte anordnen | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/anleitung/objekte/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Objekte anordnen"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/anleitung/objekte/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Wie ein Teil auf dem Bett liegt, entscheidet oft darüber, ob es gelingt. In der Ansicht Modell platzierst, drehst und teilst du deine Objekte, bevor sie gedruckt werden."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Wie ein Teil auf dem Bett liegt, entscheidet oft darüber, ob es gelingt. In der Ansicht Modell platzierst, drehst und teilst du deine Objekte, bevor sie gedruckt werden."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -22,7 +22,7 @@
 </script><script type="module" src="/swiftlet-doku/_astro/Search.astro_astro_type_script_index_0_lang.BK1XZyxE.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Farbschema wählen</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dunkel</option><option value="light" data-astro-cid-2z5xp7gb>Hell</option><option value="auto" selected data-astro-cid-2z5xp7gb>System</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Hauptnavigation" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menü</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="1a3o22a" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Hauptnavigation" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menü</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="1dyjto6" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
 		(() => {
 			try {
 				if (!matchMedia('(min-width: 50em)').matches) return;
@@ -45,7 +45,7 @@
 				);
 			} catch {}
 		})();
-	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Anleitung</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/erste-schritte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Erste Schritte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/fenster/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Das Swiftlet-Fenster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/objekte/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Objekte anordnen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Druck- und Filamentwerte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/vorschau/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Vorschau prüfen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucker/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucker einrichten</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucken/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucken</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kalibrieren/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Kalibrieren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/projekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Projekte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/app-einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Swiftlet-Einstellungen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kurzbefehle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tastaturkurzbefehle</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/iphone/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>iPhone</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Engine</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberblick/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>So arbeitet Swiftlet</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schnitt/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schnitt</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/waende/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Wände</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/arachne/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Arachne – Wände mit variabler Breite</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schale/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schale – Deck-, Boden- und massive Flächen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/infill/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Infill-Muster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberhaenge/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Überhänge</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/stuetzen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stützen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/skirt-brim/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Skirt, Brim und Mauseohren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/gcode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>G-Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/profile/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Profile und Grenzen</span></a></li></ul></details></li></ul><script aria-hidden="true">
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Anleitung</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/erste-schritte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Erste Schritte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/fenster/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Das Swiftlet-Fenster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/objekte/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Objekte anordnen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Druck- und Filamentwerte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/vorschau/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Vorschau prüfen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucker/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucker einrichten</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucken/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucken</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kalibrieren/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Kalibrieren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/projekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Projekte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/app-einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Swiftlet-Einstellungen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kurzbefehle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tastaturkurzbefehle</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/iphone/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>iPhone</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Engine</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberblick/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>So arbeitet Swiftlet</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schnitt/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schnitt</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/waende/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Wände</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/arachne/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Arachne</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schale/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schale</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/infill/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Infill</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberhaenge/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Überhänge</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/stuetzen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stützen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/skirt-brim/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Skirt, Brim und Mauseohren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/gcode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>G-Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/profile/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Profile und Grenzen</span></a></li></ul></details></li></ul><script aria-hidden="true">
 		(() => {
 			const scroller = document.getElementById('starlight__sidebar');
 			if (!window._starlightScrollRestore || !scroller) return;
@@ -55,212 +55,131 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Farbschema wählen</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dunkel</option><option value="light" data-astro-cid-2z5xp7gb>Hell</option><option value="auto" selected data-astro-cid-2z5xp7gb>System</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="anleitung"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/anleitung/erste-schritte/">Anleitung</a><span aria-hidden="true">/</span><span>Objekte anordnen</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Objekte anordnen</h1><p class="sw-hero__abstract">Modelle hinzufügen, auswählen, bewegen, drehen, skalieren und aufs Bett legen.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.CyOHANKp.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Objekte ordnest du in der Ansicht <strong>Modell</strong> (⌘1) an. Jede Änderung lässt sich mit <strong>Bearbeiten > Widerrufen</strong> (⌘Z)
-zurücknehmen.</p>
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="anleitung"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/anleitung/erste-schritte/">Anleitung</a><span aria-hidden="true">/</span><span>Objekte anordnen</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Objekte anordnen</h1><p class="sw-hero__abstract">Wie ein Teil auf dem Bett liegt, entscheidet oft darüber, ob es gelingt. In der Ansicht Modell platzierst, drehst und teilst du deine Objekte, bevor sie gedruckt werden.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.CyOHANKp.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Alles auf dieser Seite machst du in der Ansicht <strong>Modell</strong> (⌘1). Probiere ruhig aus, mit ⌘Z nimmst du jeden Schritt zurück.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="modelle-hinzufügen">Modelle hinzufügen</h2><a class="sl-anchor-link" href="#modelle-hinzufügen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Modelle hinzufügen“</span></a></div>
-<p>Swiftlet liest STL, 3MF und OBJ. OBJ-Werte gelten als mm, Materialien und Texturen werden ignoriert. Jedes Objekt einer 3MF-Datei wird ein eigenes Objekt. Besteht eines aus mehreren Teilen (z. B. aus Orca oder PrusaSlicer), fragt Swiftlet, ob die Teile <strong>Einzeln</strong> oder <strong>Als ein Objekt</strong> aufs Bett kommen. Modifier, Negativteile und Stützen-Sperren aus solchen Dateien lädt Swiftlet nicht.</p>
+<p>Ziehe STL-, 3MF- oder OBJ-Dateien ins Fenster oder klicke unten in der Seitenleiste auf <strong>+</strong>. Swiftlet verteilt das neue Objekt zusammen mit den
+vorhandenen auf dem Bett. In den <a href="/swiftlet-doku/anleitung/app-einstellungen/#projekte">Swiftlet-Einstellungen</a> kannst du das ändern.</p>
+<p>Nicht alles aus einer Datei kommt mit:</p>
 <ul>
-<li>Ziehe die Dateien ins Fenster, oder</li>
-<li>wähle <strong>Objekt > Hinzufügen …</strong> oder klicke unten in der Seitenleiste auf <strong>+</strong>.</li>
+<li><strong>Mehrteilige 3MF:</strong> Besteht ein Objekt aus mehreren Teilen, fragt Swiftlet, ob du sie <strong>Einzeln</strong> oder <strong>Als ein Objekt</strong> haben möchtest.
+Modifier, Negativteile und Stützen-Sperren aus anderen Programmen werden nicht geladen.</li>
+<li><strong>OBJ:</strong> Zahlen gelten als Millimeter, Materialien und Texturen entfallen.</li>
+<li><strong>Beschädigte Modelle:</strong> Löcher in der Oberfläche schließt Swiftlet und weist in der Problemliste darauf hin. Sieh dir dann die Vorschau genauer an.</li>
 </ul>
-<p>Neue Objekte werden zusammen mit den vorhandenen verteilt. Soll ein einzelnes neues Objekt stattdessen in die Bettmitte,
-stelle das in den <a href="/swiftlet-doku/anleitung/app-einstellungen/#projekte">Swiftlet-Einstellungen</a> um. Dort dreht <strong>Neue Objekte drehen</strong> neue
-Objekte, etwa um 45° bei CoreXY.</p>
-<p>Beschädigte Dreiecke lässt Swiftlet beim Laden weg. Ist ein Modell nicht dicht, schließt Swiftlet die Löcher und meldet das in der Problemliste. Prüfe dann die Vorschau.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="objekte-auswählen">Objekte auswählen</h2><a class="sl-anchor-link" href="#objekte-auswählen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Objekte auswählen“</span></a></div>
-<ul>
-<li>Klicke auf ein Objekt. Mit ⌘ oder ⇧ fügst du weitere hinzu oder nimmst sie heraus.</li>
-<li><strong>Bearbeiten > Alles auswählen</strong> (⌘A) wählt alle Objekte außer den ausgeblendeten.</li>
-<li>Ein Klick ins Leere hebt die Auswahl auf, ebenso esc.</li>
-</ul>
+<p>Klicke auf ein Objekt, mit ⌘ oder ⇧ nimmst du weitere dazu. ⌘A wählt alle, ein Klick ins Leere oder esc hebt die Auswahl auf.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="objekte-bewegen">Objekte bewegen</h2><a class="sl-anchor-link" href="#objekte-bewegen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Objekte bewegen“</span></a></div>
-<p>Ziehe ein ausgewähltes Objekt über das Bett, oder gib in der Objektkarte unten rechts unter <strong>Position</strong> X und Y ein.
-Sind mehrere Objekte ausgewählt, ziehst du sie gemeinsam.
-Rot markierte Objekte passen einschließlich Skirt und Brim nicht in den Bauraum.</p>
-<p>Überschneiden sich zwei Objekte auf dem Bett, warnt Swiftlet in der Problemliste und druckt sie als ein Teil. Verglichen wird der
-Umriss von oben mit Aussparungen und Löchern: Ein Teil in der Aussparung eines anderen ist keine Überschneidung, Berühren ist erlaubt.</p>
+<p>Ziehe ein ausgewähltes Objekt über das Bett oder gib in der Objektkarte unter <strong>Position</strong> genaue Werte ein. Wird es rot, passt es mit Skirt und
+Brim nicht mehr in den Bauraum.</p>
+<p>Überschneiden sich zwei Objekte, druckt Swiftlet sie als ein Teil und weist dich darauf hin. Ein kleines Teil darf aber in der Aussparung eines großen
+liegen, und berühren dürfen sie sich auch.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="alle-anordnen">Alle anordnen</h2><a class="sl-anchor-link" href="#alle-anordnen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Alle anordnen“</span></a></div>
-<p>Klicke oben rechts auf <strong>Anordnen</strong> oder wähle <strong>Objekt > Alle anordnen</strong> (⇧⌘A). Swiftlet sucht die
-kompakteste Anordnung mit Platz für Brim und Skirt. Teile greifen dabei ineinander, kleine liegen auch in Aussparungen und
-Löchern großer Teile.
-Objekte werden in 15°-Schritten um Z gedreht, wenn sie sonst nicht passen oder die Gruppe dadurch kleiner wird. Ein Teil, das zu groß
-für das Bett ist, dreht Swiftlet vorher um 90° oder, wenn das nicht reicht, in 1°-Schritten passend. Rechtsklick auf <strong>Anordnen</strong> > <strong>Abstand</strong> stellt den Abstand
-zwischen den Teilen ein (2–20 mm, Standard 6 mm) und ordnet gleich neu an; Brims halten immer genug Abstand.</p>
+<p><strong>Anordnen</strong> oben rechts (⇧⌘A) sucht die Anordnung, die am wenigsten Platz braucht. Kleine Teile landen dabei auch in Löchern und Aussparungen der
+großen, und wenn es hilft, dreht Swiftlet Objekte um die Z-Achse.</p>
+<p>Zwischen den Teilen bleiben 6 mm frei. Mit Rechtsklick auf <strong>Anordnen</strong> > <strong>Abstand</strong> wählst du 2 bis 20 mm. Platz für Brim und Skirt kommt immer dazu.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="objekte-drehen">Objekte drehen</h2><a class="sl-anchor-link" href="#objekte-drehen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Objekte drehen“</span></a></div>
-<ul>
-<li>Um 90°: <strong>Objekt > Drehen (90°) > Um X/Y/Z</strong> (⌥⌘X/Y/Z) oder Rechtsklick > <strong>Um 90° drehen</strong>.</li>
-<li>Beliebig: in der Objektkarte unter <strong>Drehung</strong> einen Winkel je Achse eingeben.</li>
-<li>Mit der Maus: Klicke in ein <strong>Drehung</strong>-Feld und ziehe an einem der drei Ringe um das Objekt. Der Ring rastet bei 0°, 90°
-und 180° ein, mit ⇧ in 15°-Schritten. Esc blendet die Ringe aus. Nur bei einem einzelnen Objekt, nicht in 2D.</li>
-</ul>
-<p>Bei mehreren ausgewählten Objekten zeigt <strong>Drehung</strong> den gemeinsamen Winkel (sonst 0°); eine Eingabe dreht alle um
-die Differenz. Um Z dreht sich die Gruppe als Block um ihre Mitte, die Anordnung bleibt erhalten. Um X und Y dreht sich
-jedes Objekt an seinem Platz.</p>
+<p>Am schnellsten geht es um 90°, mit ⌥⌘X, ⌥⌘Y oder ⌥⌘Z. Beliebige Winkel gibst du in der Objektkarte unter <strong>Drehung</strong> ein. Klickst du dort in ein Feld,
+erscheinen um das Objekt drei Ringe, an denen du es mit der Maus drehst. Mit ⇧ rasten sie in 15°-Schritten ein.</p>
+<p>Mehrere ausgewählte Objekte drehen sich um Z gemeinsam um ihre Mitte, um X und Y jedes für sich. Die Ringe gibt es nur bei einem einzelnen Objekt.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="objekte-spiegeln">Objekte spiegeln</h2><a class="sl-anchor-link" href="#objekte-spiegeln"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Objekte spiegeln“</span></a></div>
-<p><strong>Objekt > Spiegeln</strong> oder Rechtsklick > <strong>Spiegeln</strong>, dann <strong>Entlang X</strong>, <strong>Y</strong> oder <strong>Z</strong>. Das Objekt bleibt an seinem
-Platz. Entfernte Stützen kommen zurück. Mehrere Objekte spiegeln sich entlang X und Y als Block um ihre Mitte.</p>
+<p><strong>Objekt > Spiegeln</strong> spiegelt entlang X, Y oder Z, zum Beispiel um aus einem linken Halter einen rechten zu machen.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="auf-eine-fläche-legen">Auf eine Fläche legen</h2><a class="sl-anchor-link" href="#auf-eine-fläche-legen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Auf eine Fläche legen“</span></a></div>
-<ol>
-<li>Klicke oben rechts auf <strong>Auf Fläche legen</strong> oder drücke ⌘L.</li>
-<li>Klicke auf die Fläche, die aufs Bett soll.</li>
-</ol>
-<p>esc bricht ab.</p>
+<p>Viele Modelle liegen in der Datei schief oder auf der falschen Seite. Klicke auf <strong>Auf Fläche legen</strong> (⌘L) und dann auf die Fläche, die unten sein
+soll.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="schneiden">Schneiden</h2><a class="sl-anchor-link" href="#schneiden"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Schneiden“</span></a></div>
-<p>Teilt ein Objekt mit einer Ebene, etwa wenn es zu hoch fürs Bett ist oder ohne Stützen gedruckt werden soll.</p>
+<p>Ein Teil, das zu hoch für den Drucker ist, druckst du in zwei Hälften. Auch Stützen lassen sich oft vermeiden, wenn du ein Modell an der breitesten
+Stelle teilst.</p>
 <p><img alt="Schnittebene durch das Modell, der obere Teil ist durchsichtig. Rechts Höhe, Behalten und Auf Schnittfläche legen" loading="lazy" decoding="async" width="1200" height="1003" src="/swiftlet-doku/_astro/schneiden.D_jsiFZb_9BK5L.webp"></p>
 <ol>
-<li>Wähle das Objekt aus und klicke oben rechts auf <strong>Schneiden</strong> (oder <strong>Werkzeuge > Schneiden …</strong>, ⇧⌘X).</li>
-<li>Die Ebene liegt waagerecht auf halber Höhe. Verschiebe sie mit dem Regler, im Feld <strong>Höhe</strong> oder durch Ziehen an der
-Ebene.</li>
-<li>Für einen schrägen Schnitt klicke auf eine Fläche des Modells, die nicht hinter der Ebene liegt: Die Ebene liegt dann parallel zu ihr, durch den
-angeklickten Punkt. Das Feld heißt nun <strong>Lage</strong> und misst ab dem tiefsten Punkt quer zur Ebene.</li>
-<li>Wähle unter <strong>Behalten</strong> Oberteil, Unterteil oder beide (die drei Symbole) und klicke auf <strong>Schneiden</strong> (oder drücke Return).</li>
+<li>Wähle das Objekt aus und klicke oben rechts auf <strong>Schneiden</strong> (⇧⌘X).</li>
+<li>Ziehe die Ebene an die gewünschte Stelle oder gib die <strong>Höhe</strong> ein.</li>
+<li>Wähle unter <strong>Behalten</strong>, ob du beide Teile brauchst oder nur eines, und klicke auf <strong>Schneiden</strong>.</li>
 </ol>
-<p>Die Schnittflächen werden geschlossen, auch um Löcher herum. Mit <strong>Auf Schnittfläche legen</strong> (Standard) liegt jedes
-Teil mit der Schnittfläche auf dem Bett; behältst du beide, werden alle Objekte neu verteilt. Ohne die Option bleibt jedes Teil, wie es stand. Einstellungen und Bemaltes gehen mit, Höhenbereiche
-nur, solange ein Teil aufrecht bleibt. Ein Teil aus mehreren Stücken trennt <strong>In Teile zerlegen</strong>. esc bricht ab.</p>
+<p><strong>Schräg schneiden:</strong> Klicke auf eine Fläche des Modells, und die Ebene legt sich parallel dazu durch diesen Punkt. Statt der Höhe stellst du dann die
+<strong>Lage</strong> ein, gemessen ab dem tiefsten Punkt quer zur Ebene.</p>
+<p>Die Schnittflächen werden geschlossen. Mit <strong>Auf Schnittfläche legen</strong> liegt jedes Teil danach mit ihnen auf dem Bett, sonst bleibt es, wie es stand.
+Einstellungen und Bemalung behalten die Teile, Höhenbereiche nur, solange sie aufrecht bleiben.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="messen">Messen</h2><a class="sl-anchor-link" href="#messen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Messen“</span></a></div>
-<p>Misst Durchmesser, Kanten, Abstände und Winkel direkt am Modell. Die Maße passen sich nach
-Drehen und Skalieren an und werden im Projekt gesichert.</p>
+<p>Passt die Schraube durchs Loch? Ist die Wand dick genug? Das misst du direkt am Modell.</p>
 <p><img alt="Winkel mit vier Maßen: Wandstärke 6 mm, Höhe 30 mm, Breite 40 mm, Loch 16 mm" loading="lazy" decoding="async" width="1200" height="847" src="/swiftlet-doku/_astro/messen.B79wjgVr_1EQaHH.webp"></p>
 <ol>
-<li>
-<p>Klicke oben rechts auf das Lineal, wähle <strong>Werkzeuge > Messen</strong> (⇧⌘M) oder klicke mit rechts auf ein Objekt > <strong>Messen</strong>.</p>
-</li>
-<li>
-<p>Klicke auf ein Loch oder einen Zapfen für den <strong>Durchmesser</strong>, auf eine Kante für ihre <strong>Länge</strong>. Bei einer Fase, Senkung oder
-Rundung am Rand gilt die Bohrung dahinter.</p>
-</li>
-<li>
-<p>Für einen <strong>Abstand</strong> klicke nach einer Fläche oder Ecke auf das zweite Element, nach einem Loch oder einer Kante mit <strong>⇧-Klick</strong>:</p>
+<li>Klicke oben rechts auf das Lineal (⇧⌘M).</li>
+<li>Klicke auf ein Loch für seinen <strong>Durchmesser</strong> oder auf eine Kante für ihre <strong>Länge</strong>.</li>
+<li>Für einen <strong>Abstand</strong> klicke nacheinander auf zwei Stellen. Beginnst du mit einem Loch oder einer Kante, halte beim zweiten Klick ⇧.</li>
+</ol>
+<p>Was gemessen wird, hängt von den beiden Stellen ab:</p>
 <table>
 <thead>
 <tr>
 <th>Von – bis</th>
-<th>Gemessen wird</th>
+<th>Maß</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Fläche – parallele Fläche</td>
-<td>senkrecht zwischen den Flächen, etwa eine Wandstärke</td>
+<td>Abstand, etwa eine Wandstärke</td>
 </tr>
 <tr>
 <td>Fläche – schräge Fläche, Kante – Kante</td>
-<td>der <strong>Winkel</strong></td>
+<td>Winkel</td>
 </tr>
 <tr>
 <td>Loch – Loch</td>
-<td>zwischen den Achsen</td>
+<td>Abstand der Achsen</td>
 </tr>
 <tr>
 <td>Ecke, Kante oder Loch – Fläche</td>
-<td>senkrecht zur Fläche</td>
+<td>senkrechter Abstand zur Fläche</td>
 </tr>
 <tr>
-<td>sonst</td>
-<td>Punkt zu Punkt, mit ΔX, ΔY und ΔZ</td>
+<td>alles andere</td>
+<td>Abstand der beiden Punkte, auch einzeln in X, Y und Z</td>
 </tr>
 </tbody>
 </table>
-</li>
-</ol>
-<ul>
-<li><strong>Maßlinie versetzen:</strong> Ziehe am Etikett.</li>
-<li><strong>Auf ein Maß skalieren:</strong> Klicke auf das Etikett, gib in der Karte oben rechts unter <strong>Soll</strong> den gewünschten Wert ein und klicke auf
-<strong>Skalieren</strong>. Das ganze Objekt wird gleichmäßig skaliert, etwa damit ein Loch 8 mm statt 7,6 mm misst.</li>
-<li><strong>Löschen:</strong> ⌫ oder der Papierkorb löscht das gewählte Maß, Rechtsklick auf ein Etikett > <strong>Alle Maße entfernen</strong> löscht alle.</li>
-</ul>
-<p>Gemessen wird nur innerhalb eines Objekts. esc bricht erst einen angefangenen Abstand ab, dann die Auswahl, dann das Messen.</p>
+<p>Ein Maß kann auch das Modell ändern. Soll ein Loch 8 mm statt 7,6 mm haben, klicke auf das Maß, gib unter <strong>Soll</strong> den Wert ein und klicke auf <strong>Skalieren</strong>. Das
+ganze Objekt wächst dann gleichmäßig mit.</p>
+<p>Maße gehen beim Drehen und Skalieren mit und werden im Projekt gesichert. Mit ⌫ löschst du das gewählte, per Rechtsklick auf ein Maß alle. Abstände zwischen zwei Objekten
+lassen sich nicht messen.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="naht-und-stützen-malen">Naht und Stützen malen</h2><a class="sl-anchor-link" href="#naht-und-stützen-malen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Naht und Stützen malen“</span></a></div>
-<p>Legt direkt auf dem Modell fest, wo die Naht liegen soll und wo Stützen hinkommen, und wo jeweils nicht.</p>
+<p>Swiftlet entscheidet selbst, wo die Naht verläuft und wo Stützen nötig sind. Weißt du es besser, malst du es direkt auf das Modell, zum Beispiel
+damit die Vorderseite einer Figur frei von Naht und Stützen bleibt.</p>
 <p><img alt="Bemaltes Modell: blauer Streifen an der Kante für die Naht, rotes Feld ohne Naht" loading="lazy" decoding="async" width="1200" height="847" src="/swiftlet-doku/_astro/malen.9s8nyL3W_ZEcqE6.webp"></p>
 <ol>
-<li>
-<p>Klicke oben rechts auf den Pinsel, wähle <strong>Werkzeuge > Malen</strong> oder klicke mit rechts auf ein Objekt > <strong>Naht malen</strong> /
-<strong>Stützen malen</strong>.</p>
-</li>
-<li>
-<p>Wähle oben in der Leiste <strong>Naht</strong> oder <strong>Stützen</strong>, darunter das Werkzeug:</p>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Naht</th>
-<th>Stützen</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Hier</td>
-<td><strong>Naht hier</strong> (blau)</td>
-<td><strong>Stützen hier</strong> (grün)</td>
-</tr>
-<tr>
-<td>Nicht hier</td>
-<td><strong>Keine Naht</strong> (rot)</td>
-<td><strong>Keine Stützen</strong> (orange)</td>
-</tr>
-<tr>
-<td><strong>Radieren</strong></td>
-<td>nimmt Farbe weg</td>
-<td>nimmt Farbe weg</td>
-</tr>
-</tbody>
-</table>
-</li>
-<li>
-<p>Ziehe über das Modell. Wenn du neben dem Modell ziehst, dreht sich wie gewohnt die Ansicht.</p>
-</li>
+<li>Klicke oben rechts auf den Pinsel.</li>
+<li>Wähle <strong>Naht</strong> oder <strong>Stützen</strong> und darunter, ob sie hier entstehen sollen oder nicht.</li>
+<li>Male auf das Modell. Ziehst du daneben, drehst du die Ansicht.</li>
 </ol>
-<p>Mit ⌥ malst du „nicht hier“, mit ⇧ radierst du, ohne das Werkzeug zu wechseln. Die Pinselgröße änderst du mit dem Regler oder mit den Tasten [ und ] (auf deutscher Tastatur
-Ü und +). Jeder Strich lässt sich mit ⌘Z einzeln zurücknehmen. esc oder ein Wechsel in die Vorschau beendet das Malen.</p>
-<p>Die Bemalung bleibt beim Drehen, Spiegeln und Skalieren an ihrer Stelle und wird im Projekt gesichert. <strong>Löschen</strong> in der
-Leiste oder Rechtsklick > <strong>Naht-Bemalung löschen</strong> / <strong>Stützen-Bemalung löschen</strong> entfernt sie vom ausgewählten Objekt.</p>
-<p><strong>Naht:</strong> Die <strong>Platzierung</strong> im Profil wählt weiter, aber nur unter den bemalten Punkten. Mit <strong>Ausgerichtet</strong> bleibt die
-Naht in einem gemalten Streifen in einer Linie.</p>
-<p><strong>Stützen:</strong> Nur Unterseiten zählen, Farbe auf senkrechten Wänden oder Oberseiten bleibt ohne Wirkung.</p>
-<ul>
-<li><strong>Stützen hier</strong> stützt die bemalte Unterseite, auch wenn sie steiler ist als der Schwellwinkel und auch wenn die Stützen im
-Profil <strong>aus</strong> sind. Dann entstehen nur dort Stützen. Im Vasenmodus gibt es keine Stützen.</li>
-<li><strong>Keine Stützen</strong> lässt die bemalte Stelle frei, obwohl sie Stützen bräuchte.</li>
-<li>Bei <strong>Baum</strong>-Stützen bekommt eine gemalte, sehr steile Unterseite, die kein Ast erreicht, Grid-Säulen.</li>
-</ul>
+<p>Mit gedrückter ⌥-Taste malst du „nicht hier“, mit ⇧ radierst du. Die Tasten [ und ] ändern die Pinselgröße, auf einer deutschen Tastatur sind das Ü
+und +. Ein Rechtsklick auf das Objekt löscht die ganze Bemalung. Beim Drehen, Spiegeln und Skalieren bleibt sie an ihrer Stelle.</p>
+<p><strong>Naht.</strong> Gemalte Stellen schränken ein, wo die Naht liegen darf. Welcher Punkt es dort wird, bestimmt weiter die <strong>Platzierung</strong> im Profil. Für eine
+gerade Linie male einen Streifen und lass die Platzierung auf <strong>Ausgerichtet</strong>.</p>
+<p><strong>Stützen.</strong> Farbe wirkt nur auf Unterseiten. <strong>Stützen hier</strong> gilt auch dann, wenn Stützen im Profil ausgeschaltet sind. So stützt du gezielt eine einzige
+Stelle. <strong>Keine Stützen</strong> lässt eine Stelle frei, auch wenn sie eigentlich eine bräuchte. Sehr steile Stellen, die kein Ast eines Stützbaums erreicht,
+bekommen gerade Säulen. Im Vasenmodus gibt es keine Stützen.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="größe-ändern">Größe ändern</h2><a class="sl-anchor-link" href="#größe-ändern"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Größe ändern“</span></a></div>
-<p>In der Objektkarte:</p>
-<ul>
-<li><strong>Größe</strong>: Maß je Achse in Millimetern. Ist die Kette daneben farbig, ändern sich alle Achsen gemeinsam. Klicke auf
-die Kette, um die Achsen einzeln zu ändern.</li>
-<li><strong>Skalierung</strong>: in Prozent. Bei ungleich skalierten Achsen steht hier <strong>100 %</strong>, ein Klick setzt alle Achsen zurück.</li>
-</ul>
-<p>Möglich sind 1 % bis 10 000 %. Ein Modell in Zoll passt mit 2540 %.</p>
-<p>Mehrere ausgewählte Objekte werden als Block um ihre Mitte skaliert, die Abstände wachsen mit. Bei verschieden skalierten Objekten
-ist das Feld leer.</p>
+<p>In der Objektkarte änderst du die <strong>Größe</strong> in Millimetern oder die <strong>Skalierung</strong> in Prozent, von 1 bis 10 000 %. Alle Achsen wachsen gemeinsam, bis du
+die Kette daneben löst.</p>
+<p>Ist ein Modell winzig, wurde es vermutlich in Zoll gezeichnet. Dann hilft eine Skalierung von 2540 %.</p>
+<p>Mehrere ausgewählte Objekte wachsen gemeinsam, auch die Abstände zwischen ihnen.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="eigene-einstellungen">Eigene Einstellungen</h2><a class="sl-anchor-link" href="#eigene-einstellungen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Eigene Einstellungen“</span></a></div>
-<p>Ein Objekt kann eigene Druckwerte haben, etwa feinere Schichten oder mehr Infill.</p>
+<p>Auf einem Bett muss nicht alles gleich gedruckt werden. Ein Zahnrad kann mehr Infill bekommen als das Gehäuse daneben und eine Figur feinere Schichten.</p>
 <ol>
-<li>Wähle das Objekt aus, dann <strong>Objekt > Einstellungen für dieses Objekt …</strong> (auch per Rechtsklick). Sind mehrere ausgewählt, änderst du
-alle zugleich.</li>
-<li>Der Inspector zeigt den Namen des Objekts und nur seine eigenen Werte. Füge mit <strong>+</strong> eine Einstellung hinzu, oder suche sie oben unter
-<strong>Einstellung hinzufügen</strong>, und ändere den Wert.</li>
-<li><strong>‹</strong> neben dem Namen (⌘[) oder ein Klick ins Leere führt zurück zu den Werten für alle Objekte.</li>
+<li>Wähle das Objekt aus und dann <strong>Objekt > Einstellungen für dieses Objekt …</strong>, auch per Rechtsklick.</li>
+<li>Füge mit <strong>+</strong> die Werte hinzu, die hier anders sein sollen, und ändere sie.</li>
+<li>Mit <strong>‹</strong> neben dem Namen (⌘[) kommst du zurück zu den Werten für alle Objekte.</li>
 </ol>
-<p>Solange der Inspector eigene Werte zeigt, folgt er der Auswahl.</p>
-<p><strong>Eigene Werte finden:</strong> Im Inspector für alle Objekte trägt ein Feld ein Würfel-Symbol, wenn ein Objekt es anders hat. Ein Klick darauf
-öffnet dessen Einstellungen.</p>
-<p><strong>Eigene Werte entfernen:</strong> Rechtsklick auf das Feld oder auf den Wert in der Seitenleiste > <strong>Eigenen Wert entfernen</strong>. Bis dahin bleibt
-er, auch wenn er gleich dem Wert für alle ist.</p>
+<p>Steht später neben einem Wert ein Würfel, weicht mindestens ein Objekt davon ab. Ein Klick darauf zeigt, welches. Per Rechtsklick auf den Wert entfernst du
+die Abweichung wieder.</p>
+<p>Eigene Werte werden im Projekt gesichert, nicht im Profil.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="was-gilt">Was gilt</h3><a class="sl-anchor-link" href="#was-gilt"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Was gilt“</span></a></div>
-<ul>
-<li><strong>Für alle Objekte gleich</strong> sind Höhe der ersten Schicht, Skirt, Fahrten, Vasenmodus, Lage der Naht und <strong>Innere Nähte versetzen</strong>. Die
-Suche zeigt sie mit <strong>Gilt für alle Objekte</strong>.</li>
-<li><strong>Überlappen sich Objekte</strong>, druckt das mit eigenen Werten den gemeinsamen Teil, siehe <a href="/swiftlet-doku/engine/schnitt/#objekte-mit-eigenen-einstellungen">Schnitt</a>.</li>
-<li><strong>Passt ein eigener Wert nicht</strong> zu den anderen, etwa eine Schichthöhe zu hoch für die Düse, steht das mit dem Objektnamen in der Problemliste.</li>
-<li><strong>Gesichert</strong> werden die Werte im Projekt, nicht im Profil.</li>
-<li><strong>Linienbreiten</strong> rechnet Swiftlet mit um, wenn du zwischen mm und % wechselst.</li>
-</ul>
+<p>Manches kann es auf dem Bett nur einmal geben. Höhe der ersten Schicht, Skirt, Fahrten, Vasenmodus, Lage der Naht und <strong>Innere Nähte versetzen</strong> gelten
+deshalb immer für alle Objekte.</p>
+<p>Überlappen sich zwei Objekte, druckt das mit eigenen Werten den gemeinsamen Teil. Was das bringt, steht unter
+<a href="/swiftlet-doku/engine/schnitt/#objekte-mit-eigenen-einstellungen">Schnitt</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="gruppen">Gruppen</h2><a class="sl-anchor-link" href="#gruppen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Gruppen“</span></a></div>
-<p>Mehrere Objekte als eine Einheit: Sie bleiben beim Anordnen zusammen und teilen Einstellungen.</p>
+<p>Teile, die zusammengehören, fasst du zu einer Gruppe zusammen. Sie bleiben dann beim Anordnen beieinander und können gemeinsame Einstellungen haben.</p>
 <table>
 <thead>
 <tr>
@@ -271,101 +190,47 @@ Suche zeigt sie mit <strong>Gilt für alle Objekte</strong>.</li>
 <tbody>
 <tr>
 <td>Gruppieren</td>
-<td>Objekte auswählen, dann <strong>Objekt > Gruppieren</strong> (⌘G)</td>
+<td>Objekte auswählen, dann ⌘G</td>
 </tr>
 <tr>
 <td>Aufheben</td>
-<td><strong>Objekt > Gruppierung aufheben</strong> (⇧⌘G)</td>
+<td>⇧⌘G</td>
 </tr>
 <tr>
 <td>Objekt hinzufügen</td>
-<td>Gruppe und Objekt auswählen, dann ⌘G (<strong>Zu „…“ hinzufügen</strong>), oder in der Seitenleiste auf die Gruppe ziehen</td>
+<td>Gruppe und Objekt auswählen, dann ⌘G, oder in der Seitenleiste auf die Gruppe ziehen</td>
 </tr>
 <tr>
 <td>Objekt herausnehmen</td>
-<td>In der Seitenleiste zwischen oder unter die obersten Zeilen ziehen</td>
+<td>In der Seitenleiste aus der Gruppe ziehen</td>
 </tr>
 <tr>
-<td>Ganze Gruppe wählen</td>
-<td>Klick auf eines ihrer Objekte oder auf ihre Zeile</td>
-</tr>
-<tr>
-<td>Ein Objekt daraus wählen</td>
-<td>Zweiter Klick auf das Objekt oder Klick auf seine Zeile</td>
+<td>Ein einzelnes Objekt wählen</td>
+<td>Zweimal nacheinander darauf klicken, der erste Klick wählt die Gruppe</td>
 </tr>
 <tr>
 <td>Umbenennen</td>
-<td>Klick auf den Namen der ausgewählten Gruppe oder <strong>Objekt > Umbenennen …</strong></td>
-</tr>
-<tr>
-<td>Ausblenden</td>
-<td>Auge in der Zeile der Gruppe</td>
+<td>Auf den Namen der ausgewählten Gruppe klicken</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Ausgeblendete Gruppen</strong> bleiben auf der Platte, werden aber weder gezeigt noch gedruckt, und <strong>Alle anordnen</strong> lässt sie stehen. Das passt für
-Varianten, von denen nur eine gedruckt wird.</p>
-<p><strong>Anordnen:</strong> <strong>Alle anordnen</strong> legt die Objekte einer Gruppe dicht nebeneinander, ohne sie zu drehen, und schiebt die Gruppe als Block. Sollen sie so
-bleiben, wie du sie gelegt hast: Rechtsklick > <strong>Anordnung beibehalten</strong> (Schloss in der Seitenleiste).</p>
-<p><strong>Einstellungen:</strong> Ist die ganze Gruppe ausgewählt, öffnet <strong>Einstellungen für diese Gruppe …</strong> die Werte für alle ihre Objekte. Eigene Werte
-eines einzelnen Objekts gelten vor denen der Gruppe. Höhenbereiche gibt es nur je Objekt.</p>
-<p><strong>Aufheben, Umgruppieren, Kopieren:</strong> Die Werte der Gruppe wandern in die Objekte, gedruckt wird dasselbe. Eine duplizierte Gruppe wird eine
-neue Gruppe, ein einzeln dupliziertes Objekt bleibt in seiner.</p>
+<p><strong>Varianten.</strong> Mit dem Auge in der Seitenleiste blendest du eine Gruppe aus. Sie bleibt im Projekt, wird aber nicht gedruckt. So kannst du mehrere
+Varianten aufheben und jeweils nur eine drucken.</p>
+<p><strong>Anordnen.</strong> <strong>Alle anordnen</strong> legt die Objekte einer Gruppe dicht nebeneinander. Hast du sie selbst genau platziert, wähle per Rechtsklick
+<strong>Anordnung beibehalten</strong>. Die Gruppe wird dann nur als Ganzes verschoben.</p>
+<p><strong>Einstellungen.</strong> Ist die ganze Gruppe ausgewählt, gelten <strong>Einstellungen für diese Gruppe …</strong> für alle ihre Objekte. Hat ein Objekt einen eigenen Wert, geht
+der vor. Hebst du die Gruppe auf, übernehmen die Objekte ihre Werte, am Druck ändert sich nichts.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="höhenbereiche">Höhenbereiche</h2><a class="sl-anchor-link" href="#höhenbereiche"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Höhenbereiche“</span></a></div>
-<p>Ab einer Höhe andere Werte, etwa feinere Schichten für eine Spitze oder mehr Infill für einen Gewindeteil.</p>
+<p>Ein Objekt kann auch in der Höhe unterschiedlich gedruckt werden, etwa mit feineren Schichten an einer Spitze oder mehr Infill an einem Gewinde.</p>
 <ol>
-<li>Rechtsklick auf das Objekt > <strong>Höhenbereich hinzufügen</strong> (auch im Menü <strong>Objekt</strong>). Der neue Bereich reicht von der
-halben Höhe bis oben, ein weiterer füllt die oberste freie Lücke. Ist alles belegt, kommt keiner dazu.</li>
-<li>Im Inspector oben unter <strong>Höhenbereich</strong> <strong>Von</strong> und <strong>Bis</strong> mit den Schiebereglern oder als Zahl (mm über dem Bett)
-einstellen oder die beiden Ebenen im Modell ziehen (in 0,1-mm-Schritten).
-Dann Werte wie bei den eigenen Einstellungen hinzufügen (<strong>+</strong> oder Suche).</li>
-<li><strong>‹</strong> (⌘[) führt zurück zum Objekt.</li>
+<li>Wähle per Rechtsklick auf das Objekt <strong>Höhenbereich hinzufügen</strong>.</li>
+<li>Stelle im Inspector <strong>Von</strong> und <strong>Bis</strong> ein oder ziehe die beiden Ebenen im Modell.</li>
+<li>Füge mit <strong>+</strong> die Werte hinzu, die dort gelten sollen.</li>
 </ol>
-<p>In der Seitenleiste stehen die Bereiche unter dem Objekt. Ein Klick öffnet einen Bereich, Rechtsklick > <strong>Höhenbereich entfernen</strong>
-löscht ihn.
-Die Werte eines Bereichs gelten vor den eigenen Werten des Objekts. Überlappen sich zwei, gewinnt der untere in der Liste.
-Stützen, Brim, Skirt und alles zur ersten Schicht gelten fürs ganze Objekt; die Suche zeigt sie mit <strong>Gilt fürs ganze
-Objekt</strong>.</p>
+<p>Du findest die Bereiche in der Seitenleiste unter dem Objekt, dort entfernst du sie auch per Rechtsklick. Ein Wert im Höhenbereich geht vor dem Wert des Objekts.
+Überlappen sich zwei Bereiche, gilt der untere in der Liste. Stützen, Brim, Skirt und alles zur ersten Schicht gelten immer fürs ganze Objekt.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="duplizieren-kopieren-entfernen">Duplizieren, kopieren, entfernen</h2><a class="sl-anchor-link" href="#duplizieren-kopieren-entfernen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Duplizieren, kopieren, entfernen“</span></a></div>
-<table>
-<thead>
-<tr>
-<th>Befehl</th>
-<th>Kurzbefehl</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Objekt > Duplizieren</strong></td>
-<td>⌘D</td>
-</tr>
-<tr>
-<td><strong>Objekt > In Teile zerlegen</strong></td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Objekt > Gruppieren</strong> / <strong>Gruppierung aufheben</strong></td>
-<td>⌘G / ⇧⌘G</td>
-</tr>
-<tr>
-<td><strong>Bearbeiten > Kopieren</strong> / <strong>Einsetzen</strong></td>
-<td>⌘C / ⌘V</td>
-</tr>
-<tr>
-<td><strong>Objekt > Umbenennen …</strong> (oder Klick auf den Namen des ausgewählten Objekts in der Seitenleiste, Doppelklick auf den Namen in der Objektkarte)</td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Objekt > Entfernen</strong></td>
-<td>⌘⌫</td>
-</tr>
-<tr>
-<td><strong>Objekt > Alle entfernen</strong></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p>Kopien werden mit den übrigen Objekten neu verteilt und behalten ihre Maße. <strong>In Teile zerlegen</strong> macht aus jedem getrennten Körper eines
-Objekts ein eigenes Objekt, etwa bei einer STL mit mehreren Teilen. Jedes Teil bleibt an seiner Stelle, schwebende
-Teile kommen aufs Bett. Einstellungen, Höhenbereiche, Bemaltes und Maße gehen mit; ein Maß zwischen zwei Körpern entfällt. Hohlräume bleiben im Körper, der sie umgibt. Ein Rechtsklick auf ein Objekt oder ins Leere zeigt die
-passenden Befehle.</p></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/swiftlet-doku/anleitung/fenster/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Vorherige Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Das Swiftlet-Fenster</span></span></a><a href="/swiftlet-doku/anleitung/einstellungen/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Nächste Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Druck- und Filamentwerte</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
+<p>⌘D dupliziert ein Objekt, ⌘C und ⌘V kopieren es, ⌘⌫ entfernt es. Umbenennen kannst du es in der Seitenleiste mit einem Klick auf den Namen des ausgewählten
+Objekts.</p>
+<p>Enthält eine Datei mehrere Teile in einem Objekt, trennt <strong>Objekt > In Teile zerlegen</strong> sie. Jedes Teil bleibt an seiner Stelle und behält Einstellungen,
+Bemalung und Maße. Teile, die in der Luft hingen, kommen aufs Bett.</p></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/swiftlet-doku/anleitung/fenster/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Vorherige Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Das Swiftlet-Fenster</span></span></a><a href="/swiftlet-doku/anleitung/einstellungen/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Nächste Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Druck- und Filamentwerte</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>

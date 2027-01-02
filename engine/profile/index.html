@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Profile und Grenzen | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/engine/profile/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Profile und Grenzen"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/engine/profile/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Drucker-, Filament- und Druckprofil, zulässige Werte, Prüfung vor dem Slicen, Versionen, Import und Abgleich mit der printer.cfg."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Drucker-, Filament- und Druckprofil, zulässige Werte, Prüfung vor dem Slicen, Versionen, Import und Abgleich mit der printer.cfg."/><script>
+<!DOCTYPE html><html lang="de" dir="ltr" data-theme="dark" data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Profile und Grenzen | Swiftlet</title><link rel="canonical" href="https://nduest.github.io/swiftlet-doku/engine/profile/"/><link rel="sitemap" href="/swiftlet-doku/sitemap-index.xml"/><link rel="shortcut icon" href="/swiftlet-doku/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.13"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Profile und Grenzen"/><meta property="og:type" content="article"/><meta property="og:url" content="https://nduest.github.io/swiftlet-doku/engine/profile/"/><meta property="og:locale" content="de"/><meta property="og:description" content="Manche Werte würden einen Druck verderben oder vom Drucker abgelehnt. Swiftlet prüft sie vor dem Slicen, damit du es nicht erst nach einer Stunde Druckzeit merkst."/><meta property="og:site_name" content="Swiftlet"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Manche Werte würden einen Druck verderben oder vom Drucker abgelehnt. Swiftlet prüft sie vor dem Slicen, damit du es nicht erst nach einer Stunde Druckzeit merkst."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -22,7 +22,7 @@
 </script><script type="module" src="/swiftlet-doku/_astro/Search.astro_astro_type_script_index_0_lang.BK1XZyxE.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Farbschema wählen</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dunkel</option><option value="light" data-astro-cid-2z5xp7gb>Hell</option><option value="auto" selected data-astro-cid-2z5xp7gb>System</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Hauptnavigation" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menü</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="1a3o22a" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e));function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}var i=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)});var o=class extends HTMLElement{constructor(){super(),a(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&a(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,o);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Hauptnavigation" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menü</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="1dyjto6" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
 		(() => {
 			try {
 				if (!matchMedia('(min-width: 50em)').matches) return;
@@ -45,7 +45,7 @@
 				);
 			} catch {}
 		})();
-	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Anleitung</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/erste-schritte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Erste Schritte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/fenster/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Das Swiftlet-Fenster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/objekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Objekte anordnen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Druck- und Filamentwerte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/vorschau/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Vorschau prüfen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucker/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucker einrichten</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucken/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucken</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kalibrieren/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Kalibrieren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/projekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Projekte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/app-einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Swiftlet-Einstellungen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kurzbefehle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tastaturkurzbefehle</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/iphone/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>iPhone</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Engine</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberblick/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>So arbeitet Swiftlet</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schnitt/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schnitt</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/waende/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Wände</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/arachne/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Arachne – Wände mit variabler Breite</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schale/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schale – Deck-, Boden- und massive Flächen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/infill/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Infill-Muster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberhaenge/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Überhänge</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/stuetzen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stützen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/skirt-brim/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Skirt, Brim und Mauseohren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/gcode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>G-Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/profile/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Profile und Grenzen</span></a></li></ul></details></li></ul><script aria-hidden="true">
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Anleitung</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/erste-schritte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Erste Schritte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/fenster/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Das Swiftlet-Fenster</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/objekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Objekte anordnen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Druck- und Filamentwerte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/vorschau/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Vorschau prüfen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucker/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucker einrichten</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/drucken/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Drucken</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kalibrieren/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Kalibrieren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/projekte/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Projekte</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/app-einstellungen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Swiftlet-Einstellungen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/kurzbefehle/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Tastaturkurzbefehle</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/anleitung/iphone/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>iPhone</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Engine</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberblick/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>So arbeitet Swiftlet</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schnitt/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schnitt</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/waende/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Wände</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/arachne/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Arachne</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/schale/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Schale</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/infill/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Infill</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/ueberhaenge/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Überhänge</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/stuetzen/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Stützen</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/skirt-brim/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Skirt, Brim und Mauseohren</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/gcode/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>G-Code</span></a></li><li data-astro-cid-rmhv4bp6><a href="/swiftlet-doku/engine/profile/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Profile und Grenzen</span></a></li></ul></details></li></ul><script aria-hidden="true">
 		(() => {
 			const scroller = document.getElementById('starlight__sidebar');
 			if (!window._starlightScrollRestore || !scroller) return;
@@ -55,78 +55,22 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Farbschema wählen</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Dunkel</option><option value="light" data-astro-cid-2z5xp7gb>Hell</option><option value="auto" selected data-astro-cid-2z5xp7gb>System</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="engine"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/engine/ueberblick/">Engine</a><span aria-hidden="true">/</span><span>Profile und Grenzen</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Profile und Grenzen</h1><p class="sw-hero__abstract">Drucker-, Filament- und Druckprofil, zulässige Werte, Prüfung vor dem Slicen, Versionen, Import und Abgleich mit der printer.cfg.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.CyOHANKp.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Jeder Druck verwendet drei Profile:</p>
-<table>
-<thead>
-<tr>
-<th>Profil</th>
-<th>Enthält</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Drucker</td>
-<td>Bauraum, Düse, Bewegungsgrenzen, Firmware und ihre Funktionen, Verbindung, Start- und End-G-Code</td>
-</tr>
-<tr>
-<td>Filament</td>
-<td>Typ, Farbe, Durchmesser, Dichte, Preis, Temperaturen, Flow-Faktor, Retraction, Kühlung</td>
-</tr>
-<tr>
-<td>Druck</td>
-<td>Schichten, Linien, Wände, Infill, Naht, Stützen, Skirt/Brim, Geschwindigkeiten, Beschleunigung</td>
-</tr>
-</tbody>
-</table>
-<p>Jedes Profil ist vollständig und hängt von keinem anderen ab. „Duplizieren“ kopiert alle Werte.</p>
-<p><strong>Je Drucker verschieden.</strong> Hotend und Extruder bestimmen, wie ein Filament fließt. Diese Werte speichert das Filament
-deshalb für jeden Drucker, alle anderen einmal:</p>
-<table>
-<thead>
-<tr>
-<th>Gruppe</th>
-<th>Je Drucker</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Temperaturen</td>
-<td>Düse, Düse erste Schicht</td>
-</tr>
-<tr>
-<td>Extrusion</td>
-<td>Flow-Faktor, Pressure Advance, max. Volumenstrom</td>
-</tr>
-<tr>
-<td>Retraction</td>
-<td>alle</td>
-</tr>
-</tbody>
-</table>
-<p>Ein Druckprofil gilt für alle Drucker oder nur für die zugeordneten. Sind alle zugeordneten gelöscht, gilt es wieder für alle.</p>
-<div class="sl-heading-wrapper level-h2"><h2 id="speichern-und-laden">Speichern und Laden</h2><a class="sl-anchor-link" href="#speichern-und-laden"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Speichern und Laden“</span></a></div>
-<p>Alle Profile liegen in <code dir="auto">~/Library/Application Support/Swiftlet/profiles.json</code>. Der API-Key liegt im Schlüsselbund. Beim Laden:</p>
-<ol>
-<li><strong>Ergänzen:</strong> Felder, die ein älteres Profil nicht kennt, bekommen den heutigen Standardwert. Ausnahme: Druckprofile aus der Zeit vor Arachne behalten klassische Wände.</li>
-<li><strong>Begrenzen:</strong> Werte außerhalb des erlaubten Bereichs werden auf die Grenze gesetzt.</li>
-<li><strong>Auffüllen:</strong> Fehlt eine Profilart ganz, kommen die Standardprofile dazu.</li>
-</ol>
-<p>Eine unlesbare Datei wird als <code dir="auto">profiles.json.bak</code> gesichert und gemeldet.</p>
-<div class="sl-heading-wrapper level-h2"><h2 id="prüfung-vor-dem-slicen">Prüfung vor dem Slicen</h2><a class="sl-anchor-link" href="#prüfung-vor-dem-slicen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Prüfung vor dem Slicen“</span></a></div>
-<p>Jedes Zahlenfeld hat feste Grenzen, der Tooltip zeigt sie. Manche Grenzen hängen von mehreren Werten ab. Ein Verstoß blockiert das Slicen und steht in der Problemliste, ein Klick führt zur Einstellung.</p>
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="de" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sw-hero" data-section="engine"><div class="sw-hero__icon" aria-hidden="true"><svg viewBox="0 0 200 250" fill="none" stroke="currentColor" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"><path d="M36 12h92l62 62v152a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V26a14 14 0 0 1 14-14z"></path><path d="M128 12v48a14 14 0 0 0 14 14h48"></path><path d="M66 188h90"></path></svg></div><nav class="sw-hero__path" aria-label="Pfad"><a href="/swiftlet-doku/engine/ueberblick/">Engine</a><span aria-hidden="true">/</span><span>Profile und Grenzen</span></nav><div class="sw-hero__eyebrow">Artikel</div><h1 id="_top">Profile und Grenzen</h1><p class="sw-hero__abstract">Manche Werte würden einen Druck verderben oder vom Drucker abgelehnt. Swiftlet prüft sie vor dem Slicen, damit du es nicht erst nach einer Stunde Druckzeit merkst.</p></div><script type="module" src="/swiftlet-doku/_astro/PageTitle.astro_astro_type_script_index_0_lang.CyOHANKp.js"></script></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Wie du Profile wählst, änderst und weitergibst, steht in der <a href="/swiftlet-doku/anleitung/einstellungen/">Anleitung</a>. Hier geht es darum, was Swiftlet prüft, was es aus der <code dir="auto">printer.cfg</code> übernimmt und wie es Profile speichert.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="was-vor-dem-slicen-geprüft-wird">Was vor dem Slicen geprüft wird</h2><a class="sl-anchor-link" href="#was-vor-dem-slicen-geprüft-wird"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Was vor dem Slicen geprüft wird“</span></a></div>
+<p>Jedes Zahlenfeld hat einen erlaubten Bereich, den du siehst, wenn der Zeiger auf seinem Namen ruht. Manche Grenzen ergeben sich aber erst aus mehreren Werten zusammen. Wird eine davon verletzt, blockiert das Slicen, und die Problemliste führt dich zur Einstellung.</p>
 <table>
 <thead>
 <tr>
 <th>Prüfung</th>
 <th>Bedingung</th>
-<th>Grund</th>
+<th>Warum</th>
 <th>Bei Düse 0,4 mm</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Schichthöhe</td>
-<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><mn>80</mn><mtext> </mtext><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">\le 80\,\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">80</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">%</span></span></span></span> der Düse</td>
+<td>höchstens 80 % der Düse</td>
 <td>Eine höhere Raupe wird nicht flachgedrückt und haftet nicht</td>
 <td>≤ 0,32 mm</td>
 </tr>
@@ -137,46 +81,46 @@ deshalb für jeden Drucker, alle anderen einmal:</p>
 <td>0,24–0,8 mm</td>
 </tr>
 <tr>
-<td>Breiter als hoch</td>
-<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>></mo><mi>h</mi></mrow><annotation encoding="application/x-tex">w > h</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">h</span></span></span></span></td>
-<td>Voraussetzung des <a href="../ueberblick/#die-raupe">Raupenmodells</a></td>
+<td>Breite und Höhe</td>
+<td>Linie breiter als hoch</td>
+<td>Sonst entsteht keine flache <a href="../ueberblick/#die-raupe">Raupe</a></td>
 <td>–</td>
 </tr>
 <tr>
 <td>Querschnitt</td>
-<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>≤</mo><msub><mi>A</mi><mtext>max</mtext></msub></mrow><annotation encoding="application/x-tex">A \le A_\text{max}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">max</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
-<td>Klipper bricht den Druck ab, Marlin prüft das nicht</td>
+<td>höchstens <code dir="auto">max_extrude_cross_section</code></td>
+<td>Klipper bricht den Druck sonst ab. Marlin prüft das nicht</td>
 <td>≤ 0,64 mm²</td>
 </tr>
 <tr>
 <td>Elefantenfuß</td>
-<td>≤ Linienbreite der ersten Schicht</td>
+<td>höchstens Linienbreite der ersten Schicht</td>
 <td>Darüber entfallen ganze Linien</td>
 <td>≤ 0,5 mm</td>
 </tr>
 <tr>
 <td>Düsentemperatur</td>
 <td><code dir="auto">min_extrude_temp</code> bis <code dir="auto">max_temp</code></td>
-<td>Der Drucker extrudiert außerhalb nicht oder lehnt ab</td>
+<td>Außerhalb fördert der Drucker nicht oder lehnt den Befehl ab</td>
 <td>–</td>
 </tr>
 <tr>
 <td>Betttemperatur</td>
-<td>≤ <code dir="auto">max_temp</code> in <code dir="auto">[heater_bed]</code></td>
+<td>höchstens <code dir="auto">max_temp</code> in <code dir="auto">[heater_bed]</code></td>
 <td>Der Drucker lehnt höhere Werte ab</td>
 <td>–</td>
 </tr>
 <tr>
 <td>Bauraum</td>
 <td>Objekt samt <a href="../skirt-brim/#platz-auf-dem-bett">Rand</a> auf dem Bett</td>
-<td></td>
+<td>Die Düse käme sonst nicht überall hin</td>
 <td>–</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Linienbreiten in Prozent:</strong> Ein Klick auf die Einheit (mm oder %) schaltet alle Breiten um, die Linien bleiben gleich breit. In Prozent passt ein Profil zu jeder Düse.</p>
-<p><strong>Extrusionsquerschnitt.</strong> Klipper bricht mit „Move exceeds maximum extrusion“ ab, wenn eine Linie mehr Material je mm bekommt als <code dir="auto">max_extrude_cross_section</code>. Ohne Eintrag gilt <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><msup><mrow><mtext>D</mtext><mover accent="true"><mtext>u</mtext><mo>¨</mo></mover><mtext>se</mtext></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4 \times
-\text{Düse}^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8873em;"></span><span class="mord"><span class="mord text"><span class="mord">D</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">u</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">¨</span></span></span></span></span></span></span><span class="mord">se</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8873em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>. Geprüft wird die Raupe mit allen Flow-Faktoren, bei Arachne die breiteste mögliche:</p>
+<p>Linienbreiten kannst du in mm oder in Prozent der Düse angeben. Ein Klick auf die Einheit schaltet um, ohne dass sich die Linien ändern. In Prozent passt dasselbe Profil zu jeder Düse.</p>
+<p><strong>„Move exceeds maximum extrusion“</strong> meldet Klipper, wenn eine Linie mehr Material je Millimeter bekommt, als <code dir="auto">max_extrude_cross_section</code> erlaubt. Ohne Eintrag sind das <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><msup><mrow><mtext>D</mtext><mover accent="true"><mtext>u</mtext><mo>¨</mo></mover><mtext>se</mtext></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4 \times \text{Düse}^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8873em;"></span><span class="mord"><span class="mord text"><span class="mord">D</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">u</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">¨</span></span></span></span></span></span></span><span class="mord">se</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8873em;"><span style="top:-3.1362em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>. Swiftlet prüft die dickste
+Raupe, die vorkommen kann, mit allen Flow-Faktoren:</p>
 <table>
 <thead>
 <tr>
@@ -186,7 +130,7 @@ deshalb für jeden Drucker, alle anderen einmal:</p>
 </thead>
 <tbody>
 <tr>
-<td>Standard, 0,45 × 0,2 mm</td>
+<td>Ab der zweiten Schicht, 0,45 × 0,2 mm</td>
 <td>0,081 mm²</td>
 </tr>
 <tr>
@@ -199,40 +143,8 @@ deshalb für jeden Drucker, alle anderen einmal:</p>
 </tr>
 </tbody>
 </table>
-<div class="sl-heading-wrapper level-h2"><h2 id="versionen">Versionen</h2><a class="sl-anchor-link" href="#versionen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Versionen“</span></a></div>
-<p>Jedes Sichern legt eine Version des ganzen Profils an, höchstens 100 je Profil. „Verlauf“ zeigt sie nach Tagen, mit den geänderten Feldern. <strong>Wiederherstellen</strong> setzt die alten Werte und legt dabei
-eine neue Version an. Name und zugeordnete Drucker bleiben. Der Verlauf bleibt vollständig.</p>
-<div class="sl-heading-wrapper level-h2"><h2 id="export-und-import">Export und Import</h2><a class="sl-anchor-link" href="#export-und-import"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Export und Import“</span></a></div>
-<p>Exportiert wird ein Profil mit seinem Verlauf. Beim Import entscheidet die ID des Profils, nicht der Name:</p>
-<table>
-<thead>
-<tr>
-<th>Lage</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Hier unbekannt</td>
-<td>Profil und Verlauf kommen dazu</td>
-</tr>
-<tr>
-<td>Die Datei ist neuer und baut auf dem hiesigen Stand auf</td>
-<td>Profil wird aktualisiert</td>
-</tr>
-<tr>
-<td>Hier gleich oder neuer</td>
-<td>Nichts ändert sich</td>
-</tr>
-<tr>
-<td>Beide Seiten haben sich getrennt geändert</td>
-<td>Die Datei wird eine Kopie „… (importiert)“</td>
-</tr>
-</tbody>
-</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="abgleich-mit-der-printercfg">Abgleich mit der printer.cfg</h2><a class="sl-anchor-link" href="#abgleich-mit-der-printercfg"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Abgleich mit der printer.cfg“</span></a></div>
-<p>„Abgleichen …“ im Druckerprofil liest über Moonraker die aktive Klipper-Konfiguration und zeigt die Unterschiede. Nichts ändert sich ohne „Übernehmen“. Mit „printer.cfg beim Verbinden prüfen“ läuft
-der Vergleich bei jeder Verbindung mit.</p>
+<p><strong>Abgleichen …</strong> liest über Moonraker die Konfiguration, mit der Klipper gerade läuft, und zeigt, was von deinem Druckerprofil abweicht. Geändert wird nur, was du mit <strong>Übernehmen</strong> bestätigst.</p>
 <table>
 <thead>
 <tr>
@@ -314,9 +226,11 @@ der Vergleich bei jeder Verbindung mit.</p>
 </tr>
 </tbody>
 </table>
-<p>Vorausgewählt sind Zahlenwerte und das Abschalten von Funktionen, die der Drucker nicht hat. Klipper antwortet sonst mit „Unknown command“.</p>
+<p>Vorausgewählt sind Zahlenwerte und Funktionen, die der Drucker nicht hat und die deshalb abgeschaltet werden sollten.</p>
+<p>Bei manchen Druckern geht das nicht von selbst, dann steht ein Hinweis unter der Liste: bei Delta-Druckern, deren Bauraum du selbst einträgst, bei <code dir="auto">position_min</code> über 0, bei <code dir="auto">[gcode_arcs] resolution</code> über 0,1 mm und wenn der
+Start-G-Code Adaptive Mesh nutzt, aber <code dir="auto">[bed_mesh]</code> fehlt.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="start--und-end-makro">Start- und End-Makro</h3><a class="sl-anchor-link" href="#start--und-end-makro"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Start- und End-Makro“</span></a></div>
-<p>Gesucht wird <code dir="auto">START_PRINT</code> oder <code dir="auto">PRINT_START</code>. Findet sich nur ein ähnlicher Name, ist der Vorschlag nicht vorausgewählt. Aus dem Makro wird gelesen, welche Parameter es erwartet:</p>
+<p>Findet Swiftlet <code dir="auto">START_PRINT</code> oder <code dir="auto">PRINT_START</code>, schlägt es einen Aufruf mit allen Werten vor, die das Makro erwartet. Es erkennt sie an den Namen der Parameter:</p>
 <table>
 <thead>
 <tr>
@@ -347,10 +261,66 @@ der Vergleich bei jeder Verbindung mit.</p>
 </tr>
 </tbody>
 </table>
-<p>Kennt das Makro keine Temperaturen, heizt der Vorschlag selbst (<code dir="auto">M190</code> davor, <code dir="auto">M109</code> danach). Unbekannte Parameter ohne Standardwert nennt ein Hinweis. Ruft der Start-G-Code das Makro schon auf, bleibt er
-unverändert. <code dir="auto">END_PRINT</code> oder <code dir="auto">PRINT_END</code> ersetzt den End-G-Code.</p>
-<p>Nur ein Hinweis erscheint bei <code dir="auto">position_min > 0</code>, bei Delta-Druckern (Bauraum selbst eintragen), bei <code dir="auto">[gcode_arcs] resolution</code> über 0,1 mm und bei Platzhaltern für Adaptive Mesh ohne <code dir="auto">[bed_mesh]</code>.</p>
+<p>Fragt das Makro nach keiner Temperatur, heizt der vorgeschlagene G-Code selbst, mit <code dir="auto">M190</code> davor und <code dir="auto">M109</code> danach. Kennt Swiftlet einen Parameter nicht und hat das Makro keinen Ersatzwert dafür, weist es darauf hin.</p>
+<p>Rufst du das Makro schon auf, bleibt dein Start-G-Code, wie er ist. Den End-G-Code ersetzt ein Aufruf von <code dir="auto">END_PRINT</code> oder <code dir="auto">PRINT_END</code>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="was-ein-filament-je-drucker-speichert">Was ein Filament je Drucker speichert</h2><a class="sl-anchor-link" href="#was-ein-filament-je-drucker-speichert"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Was ein Filament je Drucker speichert“</span></a></div>
+<p>Wie ein Filament fließt, hängt auch von Hotend und Extruder ab. Diese Werte merkt sich das Filamentprofil deshalb für jeden Drucker einzeln, alle anderen nur einmal:</p>
+<table>
+<thead>
+<tr>
+<th>Gruppe</th>
+<th>Je Drucker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperaturen</td>
+<td>Düse, Düse erste Schicht</td>
+</tr>
+<tr>
+<td>Extrusion</td>
+<td>Flow-Faktor, Pressure Advance, max. Volumenstrom</td>
+</tr>
+<tr>
+<td>Retraction</td>
+<td>alle</td>
+</tr>
+</tbody>
+</table>
+<p>Ein Druckprofil gilt für alle Drucker oder nur für die zugeordneten. Löschst du alle zugeordneten, gilt es wieder überall.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="speichern-versionen-import">Speichern, Versionen, Import</h2><a class="sl-anchor-link" href="#speichern-versionen-import"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Speichern, Versionen, Import“</span></a></div>
+<p>Profile liegen in <code dir="auto">~/Library/Application Support/Swiftlet/profiles.json</code>, API-Keys im Schlüsselbund. Jedes Profil ist vollständig und hängt von keinem anderen ab.</p>
+<p><strong>Versionen.</strong> Jedes Sichern legt eine an, bis zu 100 je Profil. <strong>Wiederherstellen</strong> holt die alten Werte zurück und legt dabei selbst eine neue Version an, der Verlauf bleibt also vollständig. Name und zugeordnete Drucker ändern sich nicht.</p>
+<p><strong>Import.</strong> Ob zwei Profile dasselbe sind, entscheidet eine feste Kennung, nicht der Name:</p>
+<table>
+<thead>
+<tr>
+<th>Lage</th>
+<th>Ergebnis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Das Profil gibt es hier noch nicht</td>
+<td>Es kommt mit seinem Verlauf dazu</td>
+</tr>
+<tr>
+<td>Die Datei baut auf deinem Stand auf und ist neuer</td>
+<td>Dein Profil wird aktualisiert</td>
+</tr>
+<tr>
+<td>Dein Stand ist gleich oder neuer</td>
+<td>Nichts ändert sich</td>
+</tr>
+<tr>
+<td>Beide wurden getrennt geändert</td>
+<td>Du bekommst eine Kopie „… (importiert)“</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ältere und beschädigte Dateien.</strong> Kommen mit einer neuen Version Einstellungen dazu, erhalten ältere Profile dafür denselben Wert wie ein neues Profil. Nur Druckprofile aus der Zeit vor Arachne behalten klassische Wände. Werte außerhalb des
+erlaubten Bereichs setzt Swiftlet auf die Grenze, und fehlt eine Profilart ganz, kommen die mitgelieferten dazu. Eine unlesbare Datei bleibt als <code dir="auto">profiles.json.bak</code> erhalten, und Swiftlet meldet es.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="quellen">Quellen</h2><a class="sl-anchor-link" href="#quellen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Abschnitt betitelt „Quellen“</span></a></div>
 <ul>
-<li>Klipper, <a href="https://www.klipper3d.org/Config_Reference.html">Configuration reference</a>: alle Schlüssel und ihre Standardwerte</li>
+<li>Klipper, <a href="https://www.klipper3d.org/Config_Reference.html">Configuration reference</a>: alle Schlüssel und was ohne Eintrag gilt</li>
 </ul></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/swiftlet-doku/engine/gcode/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Vorherige Seite<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>G-Code</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
