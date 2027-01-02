@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/druck.Cao8X9ab.js","_astro/symbole.CXc7jC76.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DbjURQ8d.js";document.querySelector(`sw-druck`)&&e(()=>import(`./druck.Cao8X9ab.js`),__vite__mapDeps([0,1]));
